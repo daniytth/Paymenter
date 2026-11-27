@@ -1,7 +1,7 @@
 <?php
 
 return [
-    'home' => 'Strona główna',
+    'home' => 'Strona Główna',
     'shop' => 'Sklep',
     'cart' => 'Koszyk',
     'login' => 'Logowanie',
@@ -9,7 +9,7 @@ return [
     'services' => 'Usługi',
     'invoices' => 'Faktury',
     'account' => 'Konto',
-    'personal_details' => 'Dane osobowe',
+    'personal_details' => 'Dane Osobowe',
     'security' => 'Bezpieczeństwo',
     'dashboard' => 'Kokpit',
     'tickets' => 'Zgłoszenia',

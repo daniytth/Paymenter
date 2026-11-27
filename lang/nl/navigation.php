@@ -9,7 +9,7 @@ return [
     'services' => 'Diensten',
     'invoices' => 'Facturen',
     'account' => 'Account',
-    'personal_details' => 'Persoonlijke gegevens',
+    'personal_details' => 'Persoonlijke Gegevens',
     'security' => 'Beveiliging',
     'dashboard' => 'Dashboard',
     'tickets' => 'Tickets',

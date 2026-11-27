@@ -18,14 +18,14 @@ return [
     'throttle' => 'Te veel inlogpogingen. Probeer het over :seconds seconden opnieuw.',
 
     'sign_in' => 'Inloggen',
-    'sign_in_title' => 'Log in op je account',
+    'sign_in_title' => 'Log In Op Je Account',
     'or_sign_in_with' => 'Of log in met',
     'forgot_password' => 'Wachtwoord vergeten?',
     'dont_have_account' => 'Heb je nog geen account?',
     'already_have_account' => 'Heb je al een account?',
 
     'sign_up' => 'Registreren',
-    'sign_up_title' => 'Maak je account aan',
+    'sign_up_title' => 'Maak Je Account Aan',
 
     'logout' => 'Uitloggen',
 
@@ -42,7 +42,7 @@ return [
 
     'reset_password' => 'Wachtwoord resetten',
 
-    'verify_2fa' => '2FA verifiëren',
+    'verify_2fa' => '2FA Verifiëren',
     'verify' => 'Verifiëren',
 
     'verification' => [

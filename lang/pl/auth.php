@@ -17,17 +17,17 @@ return [
     'password' => 'Wprowadzone hasło jest nieprawidłowe.',
     'throttle' => 'Zbyt wiele prób logowania. Spróbuj ponownie za :seconds sekund.',
 
-    'sign_in' => 'Zaloguj się',
-    'sign_in_title' => 'Zaloguj się na swoje konto',
+    'sign_in' => 'Zaloguj Się',
+    'sign_in_title' => 'Zaloguj Się Na Swoje Konto',
     'or_sign_in_with' => 'Lub zaloguj się za pomocą',
     'forgot_password' => 'Zapomniałeś hasła?',
     'dont_have_account' => 'Nie masz jeszcze konta?',
     'already_have_account' => 'Posiadasz już konto?',
 
-    'sign_up' => 'Zarejestruj się',
-    'sign_up_title' => 'Utwórz swoje konto',
+    'sign_up' => 'Zarejestruj Się',
+    'sign_up_title' => 'Utwórz Swoje Konto',
 
-    'logout' => 'Wyloguj się',
+    'logout' => 'Wyloguj Się',
 
     'input' => [
         'email' => 'E-mail',
@@ -40,7 +40,7 @@ return [
         'account_not_registered' => 'Nie jesteś zarejestrowany na tej stronie.',
     ],
 
-    'reset_password' => 'Zresetuj hasło',
+    'reset_password' => 'Zresetuj Hasło',
 
     'verify_2fa' => 'Zweryfikuj 2FA',
     'verify' => 'Zweryfikuj',

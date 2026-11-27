@@ -4,8 +4,8 @@ return [
     'dashboard_title' => 'Dashboard',
     'welcome_back' => 'Welkom terug, :name!',
     'dashboard_description' => 'Beheer je actieve diensten, facturen en tickets.',
-    'open_tickets' => 'Open tickets',
-    'unpaid_invoices' => 'Onbetaalde facturen',
-    'active_services' => 'Actieve diensten',
-    'view_all' => 'Alles bekijken',
+    'open_tickets' => 'Open Tickets',
+    'unpaid_invoices' => 'Onbetaalde Facturen',
+    'active_services' => 'Actieve Diensten',
+    'view_all' => 'Alles Bekijken',
 ];

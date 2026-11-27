@@ -1,7 +1,7 @@
 <?php
 
 return [
-    'ticket_details' => 'Pieteikuma informācija',
+    'ticket_details' => 'Pieteikuma Informācija',
     'tickets' => 'Pieteikumi',
     'subject' => 'Temats',
     'status' => 'Statuss',
@@ -10,16 +10,16 @@ return [
     'created_at' => 'Izveidots',
     'reply' => 'Atbildēt',
 
-    'create_ticket' => 'Izveidot pieteikumu',
-    'select_department' => 'Izvēlieties nodaļu',
-    'select_priority' => 'Izvēlieties prioritāti',
+    'create_ticket' => 'Izveidot Pieteikumu',
+    'select_department' => 'Izvēlieties Nodaļu',
+    'select_priority' => 'Izvēlieties Prioritāti',
     'low' => 'Zema',
     'medium' => 'Vidēja',
     'high' => 'Augsta',
 
-    'last_activity' => 'Pēdējā aktivitāte',
+    'last_activity' => 'Pēdējā Aktivitāte',
 
     'service' => 'Pakalpojums',
-    'select_service' => 'Izvēlieties pakalpojumu',
+    'select_service' => 'Izvēlieties Pakalpojumu',
     'create' => 'Izveidot',
 ];

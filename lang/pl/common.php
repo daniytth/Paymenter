@@ -5,7 +5,7 @@ return [
 
     'button' => [
         'view' => 'Wyświetl',
-        'view_all' => 'Pokaż wszystkie',
+        'view_all' => 'Pokaż Wszystkie',
     ],
     'confirm' => 'Potwierdź',
     'cancel' => 'Anuluj',

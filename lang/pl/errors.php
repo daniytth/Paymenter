@@ -2,12 +2,12 @@
 
 return [
     '404' => [
-        'title' => 'Nie znaleziono strony',
+        'title' => 'Nie Znaleziono Strony',
         'message' => 'Przepraszamy, nie można znaleźć strony, której szukasz.',
-        'return_home' => 'Powrót do strony głównej',
+        'return_home' => 'Powrót Do Strony Głównej',
     ],
     '500' => [
-        'title' => 'Błąd serwera',
+        'title' => 'Błąd Serwera',
         'message' => 'Ups! Coś poszło nie tak po naszej stronie. Spróbuj ponownie później.',
     ],
 ];

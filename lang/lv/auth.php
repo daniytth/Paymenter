@@ -18,14 +18,14 @@ return [
     'throttle' => 'Pārāk daudz pieteikšanās mēģinājumu. Lūdzu, mēģiniet vēlreiz pēc :seconds sekundēm.',
 
     'sign_in' => 'Pieteikties',
-    'sign_in_title' => 'Pieteikties savā kontā',
+    'sign_in_title' => 'Pieteikties Savā Kontā',
     'or_sign_in_with' => 'Vai pieteikties ar',
     'forgot_password' => 'Aizmirsāt savu paroli?',
     'dont_have_account' => 'Nav konta?',
     'already_have_account' => 'Jau ir konts?',
 
     'sign_up' => 'Reģistrēties',
-    'sign_up_title' => 'Izveidot savu kontu',
+    'sign_up_title' => 'Izveidot Savu Kontu',
 
     'logout' => 'Izlogoties',
 
@@ -40,7 +40,7 @@ return [
         'account_not_registered' => 'Jūs neesat reģistrējies šajā vietnē.',
     ],
 
-    'reset_password' => 'Atiestatīt paroli',
+    'reset_password' => 'Atiestatīt Paroli',
 
     'verify_2fa' => 'Verificēt 2FA',
     'verify' => 'Verificēt',

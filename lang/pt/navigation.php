@@ -9,7 +9,7 @@ return [
     'services' => 'Serviços',
     'invoices' => 'Faturas',
     'account' => 'Conta',
-    'personal_details' => 'Dados pessoais',
+    'personal_details' => 'Dados Pessoais',
     'security' => 'Segurança',
     'dashboard' => 'Painel',
     'tickets' => 'Tickets',

@@ -1,24 +1,24 @@
 <?php
 
 return [
-    'add_to_cart' => 'Dodaj do koszyka',
+    'add_to_cart' => 'Dodaj Do Koszyka',
     'view' => 'Wyświetl',
-    'checkout' => 'Przejdź do kasy',
+    'checkout' => 'Przejdź Do Kasy',
     'remove' => 'Usuń',
     'empty_cart' => 'Twój koszyk jest pusty',
-    'total_today' => 'Łącznie dzisiaj',
-    'subtotal' => 'Suma częściowa',
+    'total_today' => 'Łącznie Dzisiaj',
+    'subtotal' => 'Suma Częściowa',
     'total' => 'Razem',
 
     'then_after_x' => 'Następnie po :time',
-    'order_summary' => 'Podsumowanie zamówienia',
+    'order_summary' => 'Podsumowanie Zamówienia',
     'edit' => 'Edytuj',
 
     'apply' => 'Zastosuj',
     'price' => 'Cena',
-    'setup_fee' => 'Opłata konfiguracyjna',
+    'setup_fee' => 'Opłata Konfiguracyjna',
 
-    'in_stock' => 'Na stanie',
+    'in_stock' => 'Na Stanie',
     'out_of_stock' => 'Produkt :product jest niedostępny',
     'not_available' => ':product nie jest dostępny w Twojej walucie',
     'user_limit' => 'Osiągnąłeś limit :product',

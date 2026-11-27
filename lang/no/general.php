@@ -29,7 +29,7 @@ return [
         'password' => 'Passord',
         'password_placeholder' => 'Ditt passord',
 
-        'password_confirmation' => 'Bekreft passord',
+        'password_confirmation' => 'Bekreft Passord',
         'password_confirmation_placeholder' => 'Bekreft ditt passord',
     ],
 

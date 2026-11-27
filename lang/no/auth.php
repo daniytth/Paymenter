@@ -18,16 +18,16 @@ return [
     'throttle' => 'For mange påloggingsforsøk. Prøv igjen om :seconds sekunder.',
 
     'sign_in' => 'Logg inn',
-    'sign_in_title' => 'Logg inn på kontoen din',
+    'sign_in_title' => 'Logg Inn På Kontoen Din',
     'or_sign_in_with' => 'Eller logg inn med',
     'forgot_password' => 'Glemt passordet?',
     'dont_have_account' => 'Har du ikke en konto?',
     'already_have_account' => 'Har du allerede en konto?',
 
-    'sign_up' => 'Registrer deg',
-    'sign_up_title' => 'Opprett konto',
+    'sign_up' => 'Registrer Deg',
+    'sign_up_title' => 'Opprett Konto',
 
-    'logout' => 'Logg ut',
+    'logout' => 'Logg Ut',
 
     'input' => [
         'email' => 'E-post',
@@ -40,7 +40,7 @@ return [
         'account_not_registered' => 'Du er ikke registrert på dette nettstedet.',
     ],
 
-    'reset_password' => 'Tilbakestill passord',
+    'reset_password' => 'Tilbakestill Passord',
 
     'verify_2fa' => 'Verifiser 2FA',
     'verify' => 'Bekreft',

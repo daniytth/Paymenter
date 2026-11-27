@@ -3,12 +3,12 @@
 return [
 
     'cronjob' => [
-        'invoices_created' => 'Utworzono faktury',
-        'orders_cancelled' => 'Anulowano zamówienia',
-        'upgrade_invoices_updated' => 'Zaktualizowano faktury aktualizacji',
-        'services_suspended' => 'Zawieszono usługi',
-        'services_terminated' => 'Zakończono usługi',
-        'tickets_closed' => 'Zamknięto zgłoszenia',
-        'email_logs_deleted' => 'Usunięto dzienniki e-mail',
+        'invoices_created' => 'Utworzono Faktury',
+        'orders_cancelled' => 'Anulowano Zamówienia',
+        'upgrade_invoices_updated' => 'Zaktualizowano Faktury Aktualizacji',
+        'services_suspended' => 'Zawieszono Usługi',
+        'services_terminated' => 'Zakończono Usługi',
+        'tickets_closed' => 'Zamknięto Zgłoszenia',
+        'email_logs_deleted' => 'Usunięto Dzienniki E-mail',
     ],
 ];

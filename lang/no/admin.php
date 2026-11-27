@@ -3,12 +3,12 @@
 return [
 
     'cronjob' => [
-        'invoices_created' => 'Fakturaer opprettet',
-        'orders_cancelled' => 'Ordrer kansellert',
-        'upgrade_invoices_updated' => 'Oppgraderingsfakturaer oppdatert',
-        'services_suspended' => 'Tjenester suspendert',
-        'services_terminated' => 'Tjenester avsluttet',
-        'tickets_closed' => 'Supporthenvendelser lukket',
-        'email_logs_deleted' => 'E-postlogger slettet',
+        'invoices_created' => 'Fakturaer Opprettet',
+        'orders_cancelled' => 'Ordrer Kansellert',
+        'upgrade_invoices_updated' => 'Oppgraderingsfakturaer Oppdatert',
+        'services_suspended' => 'Tjenester Suspendert',
+        'services_terminated' => 'Tjenester Avsluttet',
+        'tickets_closed' => 'Supporthenvendelser Lukket',
+        'email_logs_deleted' => 'E-postlogger Slettet',
     ],
 ];

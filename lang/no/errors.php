@@ -2,9 +2,9 @@
 
 return [
     '404' => [
-        'title' => 'Side ikke funnet',
+        'title' => 'Side Ikke Funnet',
         'message' => 'Beklager, siden du leter etter finnes ikke.',
-        'return_home' => 'Tilbake til startsiden',
+        'return_home' => 'Tilbake Til Startsiden',
     ],
     '500' => [
         'title' => 'Serverfeil',

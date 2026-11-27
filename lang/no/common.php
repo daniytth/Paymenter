@@ -5,11 +5,11 @@ return [
 
     'button' => [
         'view' => 'Vis',
-        'view_all' => 'Vis alle',
+        'view_all' => 'Vis Alle',
     ],
     'confirm' => 'Bekreft',
     'cancel' => 'Avbryt',
     'select' => [
-        'placeholder' => 'Vennligst velg :name',
+        'placeholder' => 'Vennligst Velg :name',
     ],
 ];

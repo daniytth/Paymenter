@@ -2,9 +2,9 @@
 
 return [
     '404' => [
-        'title' => 'Pagina niet gevonden',
+        'title' => 'Pagina Niet Gevonden',
         'message' => 'Sorry, de pagina die je zoekt kon niet worden gevonden.',
-        'return_home' => 'Terug naar home',
+        'return_home' => 'Terug Naar Home',
     ],
     '500' => [
         'title' => 'Serverfout',

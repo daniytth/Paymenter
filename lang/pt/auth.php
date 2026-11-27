@@ -18,14 +18,14 @@ return [
     'throttle' => 'Muitas tentativas de login. Tente novamente em :seconds segundos.',
 
     'sign_in' => 'Entrar',
-    'sign_in_title' => 'Entre na sua conta',
+    'sign_in_title' => 'Entre Na Sua Conta',
     'or_sign_in_with' => 'Ou entre com',
     'forgot_password' => 'Esqueceu sua senha?',
     'dont_have_account' => 'Ainda não possui uma conta?',
     'already_have_account' => 'Já tem uma conta?',
 
     'sign_up' => 'Cadastre-se',
-    'sign_up_title' => 'Crie a sua conta',
+    'sign_up_title' => 'Crie a Sua Conta',
 
     'logout' => 'Sair',
 
@@ -40,9 +40,9 @@ return [
         'account_not_registered' => 'Você não está registrado neste site.',
     ],
 
-    'reset_password' => 'Redefinir senha',
+    'reset_password' => 'Redefinir Senha',
 
-    'verify_2fa' => 'Verificar autenticação de dois fatores (2FA)',
+    'verify_2fa' => 'Verificar Autenticação De Dois Fatores (2FA)',
     'verify' => 'Verificar',
 
     'verification' => [

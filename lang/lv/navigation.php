@@ -9,9 +9,9 @@ return [
     'services' => 'Pakalpojumi',
     'invoices' => 'Rēķini',
     'account' => 'Konts',
-    'personal_details' => 'Personīgā informācija',
+    'personal_details' => 'Personīgā Informācija',
     'security' => 'Drošība',
-    'dashboard' => 'Informācijas panelis',
+    'dashboard' => 'Informācijas Panelis',
     'tickets' => 'Pieteikumi',
     'admin' => 'Administratori',
 ];

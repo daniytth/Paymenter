@@ -29,7 +29,7 @@ return [
         'password' => 'Wachtwoord',
         'password_placeholder' => 'Je wachtwoord',
 
-        'password_confirmation' => 'Bevestig wachtwoord',
+        'password_confirmation' => 'Bevestig Wachtwoord',
         'password_confirmation_placeholder' => 'Bevestig je wachtwoord',
     ],
 

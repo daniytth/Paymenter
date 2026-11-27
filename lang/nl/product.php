@@ -1,12 +1,12 @@
 <?php
 
 return [
-    'add_to_cart' => 'Aan winkelwagen toevoegen',
+    'add_to_cart' => 'Aan Winkelwagen Toevoegen',
     'view' => 'Weergeven',
     'checkout' => 'Afrekenen',
     'remove' => 'Verwijderen',
     'empty_cart' => 'Je winkelwagen is leeg',
-    'total_today' => 'Totale prijs vandaag',
+    'total_today' => 'Totale Prijs Vandaag',
     'subtotal' => 'Subtotaal',
     'total' => 'Totaal',
 
@@ -16,14 +16,14 @@ return [
 
     'apply' => 'Toepassen',
     'price' => 'Prijs',
-    'setup_fee' => 'Eenmalige kosten',
+    'setup_fee' => 'Eenmalige Kosten',
 
-    'in_stock' => 'Op voorraad',
+    'in_stock' => 'Op Voorraad',
     'out_of_stock' => 'Product :product is niet op voorraad',
     'not_available' => ':product is niet beschikbaar in jouw valuta',
     'user_limit' => 'Je hebt de limiet van :product bereikt',
     'payment_method' => 'Betaalmethode',
-    'use_credits' => 'Krediet gebruiken',
+    'use_credits' => 'Krediet Gebruiken',
     'tos' => 'Ik ga akkoord met de ',
     'tos_link' => 'Algemene voorwaarden',
     'tos_required' => 'Je moet akkoord gaan met de algemene voorwaarden',

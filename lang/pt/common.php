@@ -10,6 +10,6 @@ return [
     'confirm' => 'Confirmar',
     'cancel' => 'Cancelar',
     'select' => [
-        'placeholder' => 'Por favor, selecione :name',
+        'placeholder' => 'Por Favor, Selecione :name',
     ],
 ];
