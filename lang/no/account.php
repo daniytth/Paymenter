@@ -8,6 +8,21 @@ return [
 
     'change_password' => 'Endre Passord',
 
+    'passkeys' => 'Tilgangsnøkler',
+    'passkeys_description' => 'Bruk fingeravtrykk, ansiktsgjenkjenning, en sikkerhetsnøkkel eller enhetens PIN-kode for å logge inn.',
+    'passkeys_unsupported' => 'Denne nettleseren kan ikke legge til tilgangsnøkler. Du kan fortsatt gjennomgå og fjerne eksisterende.',
+    'passkey_name' => 'Navn På Tilgangsnøkkel',
+    'passkey_name_placeholder' => 'For eksempel, Min bærbare PC',
+    'add_passkey' => 'Legg Til Tilgangsnøkkel',
+    'no_passkeys' => 'Du har ikke lagt til noen tilgangsnøkler ennå.',
+    'passkey_added' => 'Lagt Til :date',
+    'passkey_last_used' => 'Sist Brukt :date',
+    'remove_passkey' => 'Fjern',
+    'remove_passkey_confirm' => 'Fjerne tilgangsnøkkelen «:name» fra kontoen din?',
+    'remove_passkey_password' => 'Skriv inn passordet ditt for å fjerne tilgangsnøkkelen «:name».',
+    'passkey_confirmation_required' => 'Du må kanskje bekrefte passordet ditt før du legger til eller fjerner tilgangsnøkler.',
+    'confirm_password' => 'Bekreft Passord',
+
     'two_factor_authentication' => 'Tofaktorautentisering',
     'two_factor_authentication_description' => 'Legg til et ekstra sikkerhetslag for kontoen din ved å aktivere tofaktorautentisering.',
     'two_factor_authentication_enabled' => 'Tofaktorautentisering er aktivert for kontoen din.',

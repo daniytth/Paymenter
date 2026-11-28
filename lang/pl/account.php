@@ -8,6 +8,21 @@ return [
 
     'change_password' => 'Zmień Hasło',
 
+    'passkeys' => 'Klucze Dostępu',
+    'passkeys_description' => 'Użyj odcisku palca, rozpoznawania twarzy, klucza bezpieczeństwa lub kodu PIN urządzenia, aby się zalogować.',
+    'passkeys_unsupported' => 'Ta przeglądarka nie może dodawać kluczy dostępu. Nadal możesz przeglądać i usuwać istniejące.',
+    'passkey_name' => 'Nazwa Klucza Dostępu',
+    'passkey_name_placeholder' => 'Na przykład: Mój laptop',
+    'add_passkey' => 'Dodaj Klucz Dostępu',
+    'no_passkeys' => 'Nie dodałeś jeszcze żadnych kluczy dostępu.',
+    'passkey_added' => 'Dodano :date',
+    'passkey_last_used' => 'Ostatnio Użyto :date',
+    'remove_passkey' => 'Usuń',
+    'remove_passkey_confirm' => 'Usunąć klucz dostępu „:name" z Twojego konta?',
+    'remove_passkey_password' => 'Wprowadź swoje hasło, aby usunąć klucz dostępu „:name".',
+    'passkey_confirmation_required' => 'Może być konieczne potwierdzenie hasła przed dodaniem lub usunięciem kluczy dostępu.',
+    'confirm_password' => 'Potwierdź Hasło',
+
     'two_factor_authentication' => 'Uwierzytelnianie Dwuskładnikowe',
     'two_factor_authentication_description' => 'Dodaj dodatkową warstwę zabezpieczeń do swojego konta poprzez włączenie uwierzytelniania dwuskładnikowego.',
     'two_factor_authentication_enabled' => 'Uwierzytelnianie dwuskładnikowe jest włączone dla Twojego konta.',

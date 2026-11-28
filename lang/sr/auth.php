@@ -17,20 +17,20 @@ return [
     'password' => 'Navedena lozinka je netačna.',
     'throttle' => 'Previše pokušaja prijavljivanja. Molimo pokušajte ponovo za :seconds sekundi.',
 
-    'sign_in' => 'Prijavite se',
-    'sign_in_title' => 'Prijavite se na svoj nalog',
-    'or_sign_in_with' => 'Ili se prijavite putem',
+    'sign_in' => 'Prijavite Se',
+    'sign_in_title' => 'Prijavite Se Na Svoj Nalog',
+    'or_sign_in_with' => 'Ili Se Prijavite Putem',
     'forgot_password' => 'Zaboravili ste lozinku?',
     'dont_have_account' => 'Nemate nalog?',
     'already_have_account' => 'Već imate nalog?',
 
-    'sign_up' => 'Registrujte se',
-    'sign_up_title' => 'Kreirajte svoj nalog',
+    'sign_up' => 'Registrujte Se',
+    'sign_up_title' => 'Kreirajte Svoj Nalog',
 
-    'logout' => 'Odjavite se',
+    'logout' => 'Odjavite Se',
 
     'input' => [
-        'email' => 'E-pošta',
+        'email' => 'E-Pošta',
         'email_label' => 'E-mail adresa',
         'password' => 'Lozinka',
     ],
@@ -40,7 +40,7 @@ return [
         'account_not_registered' => 'Niste registrovani na ovom sajtu.',
     ],
 
-    'reset_password' => 'Resetujte lozinku',
+    'reset_password' => 'Resetujte Lozinku',
 
     'verify_2fa' => 'Verifikujte 2FA',
     'verify' => 'Verifikujte',

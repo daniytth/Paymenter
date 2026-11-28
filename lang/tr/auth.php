@@ -17,20 +17,20 @@ return [
     'password' => 'Girilen şifre yanlış.',
     'throttle' => 'Çok fazla giriş denemesi yaptınız. Lütfen :seconds saniye sonra yeniden deneyin.',
 
-    'sign_in' => 'Giriş yap',
-    'sign_in_title' => 'Hesabınıza giriş yapın',
+    'sign_in' => 'Giriş Yap',
+    'sign_in_title' => 'Hesabınıza Giriş Yapın',
     'or_sign_in_with' => 'Ya da şununla giriş yapın',
     'forgot_password' => 'Şifrenizi mi unuttunuz?',
     'dont_have_account' => 'Hesabınız yok mu?',
     'already_have_account' => 'Zaten hesabınız var mı?',
 
-    'sign_up' => 'Kayıt ol',
-    'sign_up_title' => 'Hesap oluşturun',
+    'sign_up' => 'Kayıt Ol',
+    'sign_up_title' => 'Hesap Oluşturun',
 
-    'logout' => 'Çıkış yap',
+    'logout' => 'Çıkış Yap',
 
     'input' => [
-        'email' => 'E-posta',
+        'email' => 'E-Posta',
         'email_label' => 'E-posta adresi',
         'password' => 'Şifre',
     ],
@@ -40,9 +40,9 @@ return [
         'account_not_registered' => 'Bu siteye kayıtlı değilsiniz.',
     ],
 
-    'reset_password' => 'Şifreyi sıfırla',
+    'reset_password' => 'Şifreyi Sıfırla',
 
-    'verify_2fa' => '2FA doğrula',
+    'verify_2fa' => '2FA Doğrula',
     'verify' => 'Doğrula',
 
     'verification' => [

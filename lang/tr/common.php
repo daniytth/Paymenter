@@ -5,11 +5,11 @@ return [
 
     'button' => [
         'view' => 'Görüntüle',
-        'view_all' => 'Tümünü görüntüle',
+        'view_all' => 'Tümünü Görüntüle',
     ],
     'confirm' => 'Onayla',
     'cancel' => 'İptal',
     'select' => [
-        'placeholder' => 'Lütfen :name seçin',
+        'placeholder' => 'Lütfen :name Seçin',
     ],
 ];

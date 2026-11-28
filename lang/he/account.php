@@ -8,6 +8,21 @@ return [
 
     'change_password' => 'שנה סיסמא',
 
+    'passkeys' => 'מפתחות גישה',
+    'passkeys_description' => 'השתמש בטביעת אצבע, זיהוי פנים, מפתח אבטחה או קוד PIN של המכשיר כדי להתחבר.',
+    'passkeys_unsupported' => 'דפדפן זה אינו יכול להוסיף מפתחות גישה. עדיין ניתן לסקור ולהסיר מפתחות קיימים.',
+    'passkey_name' => 'שם מפתח גישה',
+    'passkey_name_placeholder' => 'לדוגמה, המחשב הנייד שלי',
+    'add_passkey' => 'הוסף מפתח גישה',
+    'no_passkeys' => 'עדיין לא הוספת מפתחות גישה.',
+    'passkey_added' => 'נוסף :date',
+    'passkey_last_used' => 'שימוש אחרון :date',
+    'remove_passkey' => 'הסר',
+    'remove_passkey_confirm' => 'להסיר את מפתח הגישה ":name" מהחשבון שלך?',
+    'remove_passkey_password' => 'הזן את הסיסמה שלך כדי להסיר את מפתח הגישה ":name".',
+    'passkey_confirmation_required' => 'ייתכן שתצטרך לאשר את הסיסמה שלך לפני הוספה או הסרה של מפתחות גישה.',
+    'confirm_password' => 'אשר סיסמה',
+
     'two_factor_authentication' => 'אימות דו שלבי',
     'two_factor_authentication_description' => 'הוסף שכבת אבטחה נוספת על ידי הפעלת אימות דו שלבי.',
     'two_factor_authentication_enabled' => 'אימות דו שלבי מופעל בחשבונך.',

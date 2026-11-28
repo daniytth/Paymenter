@@ -8,6 +8,21 @@ return [
 
     'change_password' => 'পাসওয়ার্ড পরিবর্তন করুন',
 
+    'passkeys' => 'পাসকী',
+    'passkeys_description' => 'সাইন ইন করতে ফিঙ্গারপ্রিন্ট, ফেস রিকগনিশন, সিকিউরিটি কী বা আপনার ডিভাইসের পিন ব্যবহার করুন।',
+    'passkeys_unsupported' => 'এই ব্রাউজার পাসকী যোগ করতে পারে না। আপনি এখনও বিদ্যমানগুলো পর্যালোচনা ও মুছে ফেলতে পারেন।',
+    'passkey_name' => 'পাসকীর নাম',
+    'passkey_name_placeholder' => 'উদাহরণস্বরূপ, আমার ল্যাপটপ',
+    'add_passkey' => 'পাসকী যোগ করুন',
+    'no_passkeys' => 'আপনি এখনও কোনো পাসকী যোগ করেননি।',
+    'passkey_added' => ':date যোগ করা হয়েছে',
+    'passkey_last_used' => 'শেষ ব্যবহার :date',
+    'remove_passkey' => 'মুছুন',
+    'remove_passkey_confirm' => 'আপনার অ্যাকাউন্ট থেকে ":name" পাসকীটি মুছে ফেলবেন?',
+    'remove_passkey_password' => '":name" পাসকীটি মুছে ফেলতে আপনার পাসওয়ার্ড লিখুন।',
+    'passkey_confirmation_required' => 'পাসকী যোগ বা মুছে ফেলার আগে আপনাকে আপনার পাসওয়ার্ড নিশ্চিত করতে হতে পারে।',
+    'confirm_password' => 'পাসওয়ার্ড নিশ্চিত করুন',
+
     'two_factor_authentication' => 'টু-ফ্যাক্টর অথেন্টিকেশন',
     'two_factor_authentication_description' => 'টু-ফ্যাক্টর অথেন্টিকেশন চালু করে আপনার অ্যাকাউন্টে আরও একটি সুরক্ষা স্তর যোগ করুন।',
     'two_factor_authentication_enabled' => 'টু-ফ্যাক্টর অথেন্টিকেশন আপনার অ্যাকাউন্টে চালু আছে।',

@@ -5,11 +5,11 @@ return [
 
     'button' => [
         'view' => 'Pogledaj',
-        'view_all' => 'Pogledaj sve',
+        'view_all' => 'Pogledaj Sve',
     ],
     'confirm' => 'Potvrdi',
     'cancel' => 'Otkaži',
     'select' => [
-        'placeholder' => 'Molimo izaberite :name',
+        'placeholder' => 'Molimo Izaberite :name',
     ],
 ];

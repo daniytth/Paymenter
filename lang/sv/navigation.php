@@ -4,7 +4,7 @@ return [
     'home' => 'Hem',
     'shop' => 'Butik',
     'cart' => 'Varukorg',
-    'login' => 'Logga in',
+    'login' => 'Logga In',
     'register' => 'Registrera',
     'services' => 'Tjänster',
     'invoices' => 'Fakturor',

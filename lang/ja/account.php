@@ -8,6 +8,22 @@ return [
 
     'change_password' => 'パスワードを変更',
 
+
+    'passkeys' => 'パスキー',
+    'passkeys_description' => '指紋、顔認証、セキュリティキー、またはデバイスのPINを使用してサインインします。',
+    'passkeys_unsupported' => 'このブラウザではパスキーを追加できません。既存のパスキーの確認と削除は引き続き可能です。',
+    'passkey_name' => 'パスキー名',
+    'passkey_name_placeholder' => '例：マイノートパソコン',
+    'add_passkey' => 'パスキーを追加',
+    'no_passkeys' => 'まだパスキーを追加していません。',
+    'passkey_added' => ':date に追加',
+    'passkey_last_used' => '最終使用 :date',
+    'remove_passkey' => '削除',
+    'remove_passkey_confirm' => 'アカウントからパスキー「:name」を削除しますか？',
+    'remove_passkey_password' => 'パスキー「:name」を削除するにはパスワードを入力してください。',
+    'passkey_confirmation_required' => 'パスキーを追加または削除する前に、パスワードの確認が必要になる場合があります。',
+    'confirm_password' => 'パスワードを確認',
+
     'two_factor_authentication' => '二要素認証',
     'two_factor_authentication_description' => '二要素認証を有効にすると、アカウントのセキュリティをさらに強化できます。',
     'two_factor_authentication_enabled' => 'お使いのアカウントでは二要素認証が有効になっています。',

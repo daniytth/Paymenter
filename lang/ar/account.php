@@ -8,6 +8,21 @@ return [
 
     'change_password' => 'تغيير كلمة المرور',
 
+    'passkeys' => 'مفاتيح المرور',
+    'passkeys_description' => 'استخدم بصمة الإصبع أو التعرف على الوجه أو مفتاح الأمان أو رمز PIN الخاص بجهازك لتسجيل الدخول.',
+    'passkeys_unsupported' => 'لا يمكن لهذا المتصفح إضافة مفاتيح المرور. لا يزال بإمكانك مراجعة المفاتيح الموجودة وإزالتها.',
+    'passkey_name' => 'اسم مفتاح المرور',
+    'passkey_name_placeholder' => 'على سبيل المثال، حاسوبي المحمول',
+    'add_passkey' => 'إضافة مفتاح مرور',
+    'no_passkeys' => 'لم تقم بإضافة أي مفاتيح مرور بعد.',
+    'passkey_added' => 'أُضيف :date',
+    'passkey_last_used' => 'آخر استخدام :date',
+    'remove_passkey' => 'إزالة',
+    'remove_passkey_confirm' => 'هل تريد إزالة مفتاح المرور ":name" من حسابك؟',
+    'remove_passkey_password' => 'أدخل كلمة المرور الخاصة بك لإزالة مفتاح المرور ":name".',
+    'passkey_confirmation_required' => 'قد تحتاج إلى تأكيد كلمة المرور الخاصة بك قبل إضافة أو إزالة مفاتيح المرور.',
+    'confirm_password' => 'تأكيد كلمة المرور',  
+
     'two_factor_authentication' => 'المصادقة الثنائية',
     'two_factor_authentication_description' => 'أضف طبقة إضافية من الأمان إلى حسابك بتفعيل المصادقة الثنائية.',
     'two_factor_authentication_enabled' => 'تم تمكين المصادقة الثنائية لحسابك.',

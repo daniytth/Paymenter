@@ -8,6 +8,21 @@ return [
 
     'change_password' => 'Wachtwoord Wijzigen',
 
+    'passkeys' => 'Toegangssleutels',
+    'passkeys_description' => 'Gebruik een vingerafdruk, gezichtsherkenning, een beveiligingssleutel of de pincode van je apparaat om in te loggen.',
+    'passkeys_unsupported' => 'Deze browser kan geen toegangssleutels toevoegen. Je kunt bestaande sleutels nog wel bekijken en verwijderen.',
+    'passkey_name' => 'Naam Toegangssleutel',
+    'passkey_name_placeholder' => 'Bijvoorbeeld: Mijn laptop',
+    'add_passkey' => 'Toegangssleutel Toevoegen',
+    'no_passkeys' => 'Je hebt nog geen toegangssleutels toegevoegd.',
+    'passkey_added' => 'Toegevoegd :date',
+    'passkey_last_used' => 'Laatst Gebruikt :date',
+    'remove_passkey' => 'Verwijderen',
+    'remove_passkey_confirm' => 'Toegangssleutel “:name” van je account verwijderen?',
+    'remove_passkey_password' => 'Voer je wachtwoord in om de toegangssleutel “:name” te verwijderen.',
+    'passkey_confirmation_required' => 'Mogelijk moet je je wachtwoord bevestigen voordat je toegangssleutels toevoegt of verwijdert.',
+    'confirm_password' => 'Wachtwoord Bevestigen',
+
     'two_factor_authentication' => 'Tweestapsverificatie',
     'two_factor_authentication_description' => 'Voeg een extra beveiligingslaag toe aan je account door tweestapsverificatie in te schakelen.',
     'two_factor_authentication_enabled' => 'Tweestapsverificatie is ingeschakeld voor je account.',

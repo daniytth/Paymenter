@@ -3,12 +3,12 @@
 return [
 
     'cronjob' => [
-        'invoices_created' => 'Oluşturulan faturalar',
-        'orders_cancelled' => 'İptal edilen siparişler',
-        'upgrade_invoices_updated' => 'Yükseltme faturaları güncellendi',
-        'services_suspended' => 'Hizmetler askıya alındı',
-        'services_terminated' => 'Hizmetler sonlandırıldı',
-        'tickets_closed' => 'Destek talepleri kapatıldı',
-        'email_logs_deleted' => 'E-posta günlükleri silindi',
+        'invoices_created' => 'Oluşturulan Faturalar',
+        'orders_cancelled' => 'İptal Edilen Siparişler',
+        'upgrade_invoices_updated' => 'Yükseltme Faturaları Güncellendi',
+        'services_suspended' => 'Hizmetler Askıya Alındı',
+        'services_terminated' => 'Hizmetler Sonlandırıldı',
+        'tickets_closed' => 'Destek Talepleri Kapatıldı',
+        'email_logs_deleted' => 'E-posta Günlükleri Silindi',
     ],
 ];

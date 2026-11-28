@@ -8,6 +8,22 @@ return [
 
     'change_password' => 'Modifier Le Mot De Passe',
 
+
+    'passkeys' => 'Clés d\'accès',
+    'passkeys_description' => 'Utilisez une empreinte digitale, la reconnaissance faciale, une clé de sécurité ou le code PIN de votre appareil pour vous connecter.',
+    'passkeys_unsupported' => 'Ce navigateur ne peut pas ajouter de clés d\'accès. Vous pouvez toujours consulter et supprimer celles existantes.',
+    'passkey_name' => 'Nom de la clé d\'accès',
+    'passkey_name_placeholder' => 'Par exemple, Mon ordinateur portable',
+    'add_passkey' => 'Ajouter une clé d\'accès',
+    'no_passkeys' => 'Vous n\'avez pas encore ajouté de clé d\'accès.',
+    'passkey_added' => 'Ajoutée le :date',
+    'passkey_last_used' => 'Dernière utilisation le :date',
+    'remove_passkey' => 'Supprimer',
+    'remove_passkey_confirm' => 'Supprimer la clé d\'accès « :name » de votre compte ?',
+    'remove_passkey_password' => 'Saisissez votre mot de passe pour supprimer la clé d\'accès « :name ».',
+    'passkey_confirmation_required' => 'Vous devrez peut-être confirmer votre mot de passe avant d\'ajouter ou de supprimer des clés d\'accès.',
+    'confirm_password' => 'Confirmer le mot de passe',
+
     'two_factor_authentication' => 'Double Authentification',
     'two_factor_authentication_description' => 'Ajoutez une couche de sécurité supplémentaire à votre compte en activant l\'authentification à deux facteurs.',
     'two_factor_authentication_enabled' => 'La double authentification est maintenant activée pour votre compte.',

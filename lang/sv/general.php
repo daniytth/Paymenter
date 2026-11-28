@@ -7,7 +7,7 @@ return [
         'first_name_placeholder' => 'Ditt förnamn',
         'last_name' => 'Efternamn',
         'last_name_placeholder' => 'Ditt efternamn',
-        'email' => 'E-post',
+        'email' => 'E-Post',
         'email_placeholder' => 'Din e-postadress',
         'phone' => 'Telefon',
         'phone_placeholder' => 'Ditt telefonnummer',
@@ -29,7 +29,7 @@ return [
         'password' => 'Lösenord',
         'password_placeholder' => 'Ditt lösenord',
 
-        'password_confirmation' => 'Bekräfta lösenord',
+        'password_confirmation' => 'Bekräfta Lösenord',
         'password_confirmation_placeholder' => 'Bekräfta ditt lösenord',
     ],
 

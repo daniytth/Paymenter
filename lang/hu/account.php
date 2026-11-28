@@ -8,6 +8,22 @@ return [
 
     'change_password' => 'Jelszó Módosítása',
 
+
+    'passkeys' => 'Hozzáférési Kulcsok',
+    'passkeys_description' => 'Jelentkezzen be ujjlenyomattal, arcfelismeréssel, biztonsági kulccsal vagy eszköze PIN-kódjával.',
+    'passkeys_unsupported' => 'Ez a böngésző nem tud hozzáférési kulcsokat hozzáadni. A meglévőket továbbra is áttekintheti és eltávolíthatja.',
+    'passkey_name' => 'Hozzáférési Kulcs Neve',
+    'passkey_name_placeholder' => 'Például: A laptopom',
+    'add_passkey' => 'Hozzáférési Kulcs Hozzáadása',
+    'no_passkeys' => 'Még nem adott hozzá hozzáférési kulcsot.',
+    'passkey_added' => 'Hozzáadva: :date',
+    'passkey_last_used' => 'Utoljára Használva: :date',
+    'remove_passkey' => 'Eltávolítás',
+    'remove_passkey_confirm' => 'Eltávolítja a(z) „:name" hozzáférési kulcsot a fiókjából?',
+    'remove_passkey_password' => 'Adja meg jelszavát a(z) „:name" hozzáférési kulcs eltávolításához.',
+    'passkey_confirmation_required' => 'Előfordulhat, hogy meg kell erősítenie jelszavát a hozzáférési kulcsok hozzáadása vagy eltávolítása előtt.',
+    'confirm_password' => 'Jelszó Megerősítése',
+
     'two_factor_authentication' => 'Kétlépcsős Azonosítás',
     'two_factor_authentication_description' => 'A kétlépcsős azonosítás engedélyezésével egy extra biztonsági védelmet adhatsz a fiókodhoz.',
     'two_factor_authentication_enabled' => 'A kétlépcsős azonosítás be van kapcsolva a fiókodhoz.',

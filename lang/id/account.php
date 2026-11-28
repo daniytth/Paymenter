@@ -8,6 +8,22 @@ return [
 
     'change_password' => 'Ubah Kata Sandi',
 
+
+    'passkeys' => 'Kunci Sandi',
+    'passkeys_description' => 'Gunakan sidik jari, pengenalan wajah, kunci keamanan, atau PIN perangkat Anda untuk masuk.',
+    'passkeys_unsupported' => 'Browser ini tidak dapat menambahkan kunci sandi. Anda tetap dapat meninjau dan menghapus kunci yang ada.',
+    'passkey_name' => 'Nama Kunci Sandi',
+    'passkey_name_placeholder' => 'Misalnya, Laptop saya',
+    'add_passkey' => 'Tambahkan Kunci Sandi',
+    'no_passkeys' => 'Anda belum menambahkan kunci sandi apa pun.',
+    'passkey_added' => 'Ditambahkan :date',
+    'passkey_last_used' => 'Terakhir digunakan :date',
+    'remove_passkey' => 'Hapus',
+    'remove_passkey_confirm' => 'Hapus kunci sandi ":name" dari akun Anda?',
+    'remove_passkey_password' => 'Masukkan kata sandi Anda untuk menghapus kunci sandi ":name".',
+    'passkey_confirmation_required' => 'Anda mungkin perlu mengonfirmasi kata sandi sebelum menambahkan atau menghapus kunci sandi.',
+    'confirm_password' => 'Konfirmasi Kata Sandi',
+
     'two_factor_authentication' => 'Autentikasi dua faktor',
     'two_factor_authentication_description' => 'Tambahkan lapisan keamanan ekstra ke akun Anda dengan mengaktifkan autentikasi dua faktor.',
     'two_factor_authentication_enabled' => 'Autentikasi dua faktor diaktifkan untuk akun Anda.',

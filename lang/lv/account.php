@@ -8,6 +8,22 @@ return [
 
     'change_password' => 'Mainīt Paroli',
 
+
+    'passkeys' => 'Piekļuves Atslēgas',
+    'passkeys_description' => 'Lai pierakstītos, izmantojiet pirksta nospiedumu, sejas atpazīšanu, drošības atslēgu vai ierīces PIN kodu.',
+    'passkeys_unsupported' => 'Šī pārlūkprogramma nevar pievienot piekļuves atslēgas. Jūs joprojām varat pārskatīt un noņemt esošās.',
+    'passkey_name' => 'Piekļuves Atslēgas Nosaukums',
+    'passkey_name_placeholder' => 'Piemēram, Mans portatīvais dators',
+    'add_passkey' => 'Pievienot Piekļuves Atslēgu',
+    'no_passkeys' => 'Jūs vēl neesat pievienojis nevienu piekļuves atslēgu.',
+    'passkey_added' => 'Pievienots :date',
+    'passkey_last_used' => 'Pēdējo Reizi Izmantots :date',
+    'remove_passkey' => 'Noņemt',
+    'remove_passkey_confirm' => 'Vai noņemt piekļuves atslēgu “:name” no jūsu konta?',
+    'remove_passkey_password' => 'Ievadiet savu paroli, lai noņemtu piekļuves atslēgu “:name”.',
+    'passkey_confirmation_required' => 'Pirms piekļuves atslēgu pievienošanas vai noņemšanas jums, iespējams, būs jāapstiprina sava parole.',
+    'confirm_password' => 'Apstipriniet Paroli',
+
     'two_factor_authentication' => 'Divfaktoru Autentifikācija',
     'two_factor_authentication_description' => 'Pievienojiet savam kontam papildu drošības slāni, iespējojot divfaktoru autentifikāciju.',
     'two_factor_authentication_enabled' => 'Jūsu kontam ir iespējota divfaktoru autentifikācija.',

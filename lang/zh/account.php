@@ -8,6 +8,21 @@ return [
 
     'change_password' => '變更密碼',
 
+    'passkeys' => '通行密钥',
+    'passkeys_description' => '使用指纹、人脸识别、安全密钥或设备 PIN 码登录。',
+    'passkeys_unsupported' => '此浏览器无法添加通行密钥。您仍然可以查看和删除现有的通行密钥。',
+    'passkey_name' => '通行密钥名称',
+    'passkey_name_placeholder' => '例如：我的笔记本电脑',
+    'add_passkey' => '添加通行密钥',
+    'no_passkeys' => '您尚未添加任何通行密钥。',
+    'passkey_added' => '添加于 :date',
+    'passkey_last_used' => '最后使用 :date',
+    'remove_passkey' => '移除',
+    'remove_passkey_confirm' => '要从您的账户中移除通行密钥“:name”吗？',
+    'remove_passkey_password' => '输入您的密码以移除通行密钥“:name”。',
+    'passkey_confirmation_required' => '在添加或移除通行密钥之前，您可能需要确认密码。',
+    'confirm_password' => '确认密码',
+
     'two_factor_authentication' => '兩步驟驗證',
     'two_factor_authentication_description' => '啟用兩步驟驗證，為您的帳戶增加多一層安全保護。',
     'two_factor_authentication_enabled' => '您的帳戶已啟用兩步驟驗證。',

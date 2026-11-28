@@ -8,6 +8,21 @@ return [
 
     'change_password' => 'Vaihda Salasana',
 
+    'passkeys' => 'Pääsyavaimet',
+    'passkeys_description' => 'Kirjaudu sisään sormenjäljellä, kasvojentunnistuksella, suojausavaimella tai laitteesi PIN-koodilla.',
+    'passkeys_unsupported' => 'Tämä selain ei voi lisätä pääsyavaimia. Voit silti tarkastella ja poistaa olemassa olevia.',
+    'passkey_name' => 'Pääsyavaimen nimi',
+    'passkey_name_placeholder' => 'Esimerkiksi kannettava tietokoneeni',
+    'add_passkey' => 'Lisää pääsyavain',
+    'no_passkeys' => 'Et ole vielä lisännyt yhtään pääsyavainta.',
+    'passkey_added' => 'Lisätty :date',
+    'passkey_last_used' => 'Viimeksi käytetty :date',
+    'remove_passkey' => 'Poista',
+    'remove_passkey_confirm' => 'Poistetaanko pääsyavain ”:name” tililtäsi?',
+    'remove_passkey_password' => 'Anna salasanasi poistaaksesi pääsyavaimen ”:name”.',
+    'passkey_confirmation_required' => 'Sinun on ehkä vahvistettava salasanasi ennen pääsyavainten lisäämistä tai poistamista.',
+    'confirm_password' => 'Vahvista salasana',
+
     'two_factor_authentication' => 'Kaksivaiheinen Tunnistautuminen',
     'two_factor_authentication_description' => 'Lisää ylimääräinen suojauskerros tilillesi ottamalla käyttöön kaksivaiheisen tunnistautumisen.',
     'two_factor_authentication_enabled' => 'Kaksivaiheinen todennus on käytössä tililläsi.',

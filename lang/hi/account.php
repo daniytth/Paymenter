@@ -8,6 +8,22 @@ return [
 
     'change_password' => 'पासवर्ड बदलें',
 
+
+    'passkeys' => 'पासकी',
+    'passkeys_description' => 'साइन इन करने के लिए फिंगरप्रिंट, फेस रिकग्निशन, सुरक्षा कुंजी या अपने डिवाइस का पिन उपयोग करें।',
+    'passkeys_unsupported' => 'यह ब्राउज़र पासकी नहीं जोड़ सकता। आप अभी भी मौजूदा पासकी की समीक्षा और हटाना कर सकते हैं।',
+    'passkey_name' => 'पासकी का नाम',
+    'passkey_name_placeholder' => 'उदाहरण के लिए, मेरा लैपटॉप',
+    'add_passkey' => 'पासकी जोड़ें',
+    'no_passkeys' => 'आपने अभी तक कोई पासकी नहीं जोड़ी है।',
+    'passkey_added' => ':date को जोड़ा गया',
+    'passkey_last_used' => 'अंतिम बार उपयोग :date',
+    'remove_passkey' => 'हटाएं',
+    'remove_passkey_confirm' => 'अपने खाते से पासकी ":name" हटाएं?',
+    'remove_passkey_password' => 'पासकी ":name" हटाने के लिए अपना पासवर्ड दर्ज करें।',
+    'passkey_confirmation_required' => 'पासकी जोड़ने या हटाने से पहले आपको अपना पासवर्ड confirm करना पड़ सकता है।',
+    'confirm_password' => 'पासवर्ड की पुष्टि करें',
+
     'two_factor_authentication' => 'दो-चरणीय प्रमाणीकरण',
     'two_factor_authentication_description' => 'दो-चरणीय प्रमाणीकरण सक्षम करके अपने खाते की सुरक्षा को और मजबूत करें।',
     'two_factor_authentication_enabled' => 'आपके खाते के लिए दो-चरणीय प्रमाणीकरण सक्षम है।',

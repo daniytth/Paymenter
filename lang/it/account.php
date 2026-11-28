@@ -8,6 +8,21 @@ return [
 
     'change_password' => 'Cambia Password',
 
+    'passkeys' => 'Chiavi Di Accesso',
+    'passkeys_description' => 'Utilizza un\'impronta digitale, il riconoscimento facciale, una chiave di sicurezza o il PIN del tuo dispositivo per accedere.',
+    'passkeys_unsupported' => 'Questo browser non può aggiungere chiavi di accesso. Puoi comunque rivedere e rimuovere quelle esistenti.',
+    'passkey_name' => 'Nome Della Chiave Di Accesso',
+    'passkey_name_placeholder' => 'Ad esempio, Il mio portatile',
+    'add_passkey' => 'Aggiungi Chiave Di Accesso',
+    'no_passkeys' => 'Non hai ancora aggiunto chiavi di accesso.',
+    'passkey_added' => 'Aggiunta Il :date',
+    'passkey_last_used' => 'Ultimo Utilizzo Il :date',
+    'remove_passkey' => 'Rimuovi',
+    'remove_passkey_confirm' => 'Rimuovere la chiave di accesso «:name» dal tuo account?',
+    'remove_passkey_password' => 'Inserisci la tua password per rimuovere la chiave di accesso «:name».',
+    'passkey_confirmation_required' => 'Potrebbe essere necessario confermare la password prima di aggiungere o rimuovere chiavi di accesso.',
+    'confirm_password' => 'Conferma Password',
+
     'two_factor_authentication' => 'Autenticazione a Due Fattori (2FA)',
     'two_factor_authentication_description' => 'Aggiungi un ulteriore livello di sicurezza al tuo account abilitando l\'autenticazione a due fattori.',
     'two_factor_authentication_enabled' => 'L\'autenticazione a due fattori è abilitata per il tuo account.',

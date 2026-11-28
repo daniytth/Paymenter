@@ -8,6 +8,21 @@ return [
 
     'change_password' => '비밀번호 변경',
 
+    'passkeys' => '패스키',
+    'passkeys_description' => '지문, 얼굴 인식, 보안 키 또는 기기 PIN을 사용하여 로그인하세요.',
+    'passkeys_unsupported' => '이 브라우저는 패스키를 추가할 수 없습니다. 기존 패스키는 계속 검토하고 제거할 수 있습니다.',
+    'passkey_name' => '패스키 이름',
+    'passkey_name_placeholder' => '예: 내 노트북',
+    'add_passkey' => '패스키 추가',
+    'no_passkeys' => '아직 패스키를 추가하지 않았습니다.',
+    'passkey_added' => ':date에 추가됨',
+    'passkey_last_used' => '마지막 사용 :date',
+    'remove_passkey' => '제거',
+    'remove_passkey_confirm' => '계정에서 패스키 ":name"을(를) 제거하시겠습니까?',
+    'remove_passkey_password' => '패스키 ":name"을(를) 제거하려면 비밀번호를 입력하세요.',
+    'passkey_confirmation_required' => '패스키를 추가하거나 제거하기 전에 비밀번호를 확인해야 할 수 있습니다.',
+    'confirm_password' => '비밀번호 확인',
+
     'two_factor_authentication' => '2단계 인증',
     'two_factor_authentication_description' => '2단계 인증을 활성화하여 계정에 추가 보안 계층을 더하세요.',
     'two_factor_authentication_enabled' => '계정에 2단계 인증이 활성화되어 있습니다.',

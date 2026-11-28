@@ -17,20 +17,20 @@ return [
     'password' => 'Det angivna lösenordet är felaktigt.',
     'throttle' => 'För många inloggningsförsök. Vänligen försök igen om :seconds sekunder.',
 
-    'sign_in' => 'Logga in',
-    'sign_in_title' => 'Logga in till ditt konto',
+    'sign_in' => 'Logga In',
+    'sign_in_title' => 'Logga In Till Ditt Konto',
     'or_sign_in_with' => 'Eller logga in med',
     'forgot_password' => 'Glömt ditt lösenord?',
     'dont_have_account' => 'Har du inget konto?',
     'already_have_account' => 'Har du redan ett konto?',
 
-    'sign_up' => 'Registrera dig',
-    'sign_up_title' => 'Skapa ditt konto',
+    'sign_up' => 'Registrera Dig',
+    'sign_up_title' => 'Skapa Ditt Konto',
 
-    'logout' => 'Logga ut',
+    'logout' => 'Logga Ut',
 
     'input' => [
-        'email' => 'E-post',
+        'email' => 'E-Post',
         'email_label' => 'E-postadress',
         'password' => 'Lösenord',
     ],
@@ -40,7 +40,7 @@ return [
         'account_not_registered' => 'Du är inte registrerad på denna webbplats.',
     ],
 
-    'reset_password' => 'Återställ lösenord',
+    'reset_password' => 'Återställ Lösenord',
 
     'verify_2fa' => 'Verifiera 2FA',
     'verify' => 'Verifiera',

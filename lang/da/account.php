@@ -8,6 +8,21 @@ return [
 
     'change_password' => 'Skift Adgangskode',
 
+    'passkeys' => 'Adgangsnøgler',
+    'passkeys_description' => 'Brug fingeraftryk, ansigtsgenkendelse, sikkerhedsnøgle eller din enheds PIN-kode til at logge ind.',
+    'passkeys_unsupported' => 'Denne browser kan ikke tilføje adgangsnøgler. Du kan stadig gennemse og fjerne eksisterende.',
+    'passkey_name' => 'Navn på adgangsnøgle',
+    'passkey_name_placeholder' => 'For eksempel min bærbare computer',
+    'add_passkey' => 'Tilføj adgangsnøgle',
+    'no_passkeys' => 'Du har ikke tilføjet nogen adgangsnøgler endnu.',
+    'passkey_added' => 'Tilføjet :date',
+    'passkey_last_used' => 'Sidst brugt :date',
+    'remove_passkey' => 'Fjern',
+    'remove_passkey_confirm' => 'Fjern adgangsnøglen ":name" fra din konto?',
+    'remove_passkey_password' => 'Indtast din adgangskode for at fjerne adgangsnøglen ":name".',
+    'passkey_confirmation_required' => 'Du skal muligvis bekræfte din adgangskode, før du tilføjer eller fjerner adgangsnøgler.',
+    'confirm_password' => 'Bekræft adgangskode',
+
     'two_factor_authentication' => 'Totrinsgodkendelse',
     'two_factor_authentication_description' => 'Tilføj et ekstra sikkerhedslag.',
     'two_factor_authentication_enabled' => 'Totrinsgodkendelse Er Slået Til På Din Konto.',

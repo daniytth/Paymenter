@@ -19,9 +19,9 @@ return [
         'city_placeholder' => 'Şehriniz',
         'address' => 'Adres',
         'address_placeholder' => 'Adresiniz',
-        'address2' => 'Adresin devamı',
+        'address2' => 'Adresin Devamı',
         'address2_placeholder' => 'Adresinizin devamı',
-        'zip' => 'Posta kodu',
+        'zip' => 'Posta Kodu',
         'zip_placeholder' => 'Posta kodunuz',
         'state' => 'İlçe',
         'state_placeholder' => 'İlçeniz',
@@ -29,7 +29,7 @@ return [
         'password' => 'Şifre',
         'password_placeholder' => 'Şifreniz',
 
-        'password_confirmation' => 'Şifreyi onayla',
+        'password_confirmation' => 'Şifreyi Onayla',
         'password_confirmation_placeholder' => 'Şifrenizi onaylayın',
     ],
 
