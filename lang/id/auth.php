@@ -52,4 +52,5 @@ return [
         'not_received' => 'Jika Anda tidak menerima email, Anda dapat meminta email verifikasi baru.',
         'request_another' => 'Kirim ulang email verifikasi',
     ],
+    'remember_me' => 'Remember me',
 ];

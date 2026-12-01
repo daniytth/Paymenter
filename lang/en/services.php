@@ -62,6 +62,8 @@ return [
     'auto_pay_not_configured' => 'Not configured',
 
     'no_services' => 'No services found',
+    'products' => 'Product(s)',
+    'expires_at' => 'Expires',
     'update_billing_agreement' => 'Update Billing Agreement',
     'clear_billing_agreement' => 'Clear Billing Agreement',
     'select_billing_agreement' => 'Select Billing Agreement',

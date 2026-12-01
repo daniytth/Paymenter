@@ -15,4 +15,9 @@ return [
     'tickets' => '服務單',
     'admin' => '管理員',
     'notifications' => '通知',
+    'avatar' => 'Avatar',
+    'toggle_menu' => 'Toggle Menu',
+    'open_user_menu' => 'Open user menu',
+    'notifications_empty' => 'No new notifications',
+    'mark_as_read' => 'Mark as read',
 ];

@@ -33,4 +33,11 @@ return [
     'select_service' => 'Pilih Layanan',
     'create' => 'Buat',
     'no_tickets' => 'Tidak ada tiket yang ditemukan',
+    'initial_message' => 'Initial message',
+    'ticket_number' => 'Ticket #:id',
+    'statuses' => [
+        'open' => 'Open',
+        'closed' => 'Closed',
+        'replied' => 'Replied',
+    ],
 ];

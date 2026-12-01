@@ -36,4 +36,10 @@ return [
     'all_rights_reserved' => '無断複製・転載を禁じます。',
     'update' => '更新',
     'save' => '保存',
+    'view' => 'View',
+    'saved' => 'Saved!',
+    'select_plan' => 'Select a plan',
+    'copyright' => '© :year :app_name. | All rights reserved.',
+    'powered_by' => 'Powered by',
+    'not_available' => 'N/A',
 ];

@@ -74,4 +74,6 @@ return [
     'label_modal_title' => '編輯服務標籤',
     'update_label' => '更新標籤',
 
+    'products' => 'Product(s)',
+    'expires_at' => 'Expires',
 ];

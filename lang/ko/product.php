@@ -26,4 +26,6 @@ return [
     'tos' => '다음에 동의합니다: ',
     'tos_link' => '서비스 이용약관',
     'tos_required' => '서비스 이용약관에 동의해야 합니다',
+    'each' => 'each',
+    'coupon' => 'Coupon',
 ];

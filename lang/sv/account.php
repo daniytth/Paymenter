@@ -52,6 +52,7 @@ return [
         'currency' => 'Valuta',
         'amount' => 'Belopp',
         'payment_gateway' => 'Betalningsgateway',
+        'amount_placeholder' => 'Amount',
     ],
 
     'notifications' => [
@@ -104,4 +105,10 @@ return [
         'denied' => 'Pushnotiser är blockerade. Aktivera dem i din webbläsares inställningar.',
         'subscribed' => 'Pushnotiser är aktiverade.',
     ],
+    'no_payment_gateways_available' => 'No payment gateways are available.',
+    'qr_code_alt' => 'QR code',
+    'transaction' => 'Transaction: :id',
+    'transaction_id_na' => 'Transaction ID N/A',
+    'using' => 'using',
+    'impersonating' => 'You are currently impersonating',
 ];

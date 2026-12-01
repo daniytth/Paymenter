@@ -15,4 +15,9 @@ return [
     'tickets' => 'टिकट्स',
     'admin' => 'एडमिन',
     'notifications' => 'सूचनाएं',
+    'avatar' => 'Avatar',
+    'toggle_menu' => 'Toggle Menu',
+    'open_user_menu' => 'Open user menu',
+    'notifications_empty' => 'No new notifications',
+    'mark_as_read' => 'Mark as read',
 ];

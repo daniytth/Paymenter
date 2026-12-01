@@ -52,6 +52,7 @@ return [
         'currency' => 'মুদ্রা',
         'amount' => 'পরিমাণ',
         'payment_gateway' => 'পেমেন্ট গেটওয়ে',
+        'amount_placeholder' => 'Amount',
     ],
 
     'notifications' => [
@@ -104,4 +105,10 @@ return [
         'denied' => 'পুশ বিজ্ঞপ্তি ব্লক করা হয়েছে। অনুগ্রহ করে আপনার ব্রাউজার সেটিংসে সেগুলি সক্রিয় করুন।',
         'subscribed' => 'পুশ বিজ্ঞপ্তি সক্রিয় করা হয়েছে।',
     ],
+    'no_payment_gateways_available' => 'No payment gateways are available.',
+    'qr_code_alt' => 'QR code',
+    'transaction' => 'Transaction: :id',
+    'transaction_id_na' => 'Transaction ID N/A',
+    'using' => 'using',
+    'impersonating' => 'You are currently impersonating',
 ];

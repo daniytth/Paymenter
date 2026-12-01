@@ -72,4 +72,17 @@ return [
     'refund_via_gateway' => 'भुगतान गेटवे के माध्यम से रिफंड',
     'deleted_user' => 'हटाया गया उपयोगकर्ता',
 
+    'items' => 'Item(s)',
+    'pay' => 'Pay',
+    'processing' => 'Processing...',
+    'statuses' => [
+        'paid' => 'Paid',
+        'pending' => 'Pending',
+        'cancelled' => 'Cancelled',
+        'draft' => 'Draft',
+    ],
+    'adjustment_statuses' => [
+        'active' => 'Active',
+        'voided' => 'Voided',
+    ],
 ];

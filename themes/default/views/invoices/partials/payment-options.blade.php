@@ -117,7 +117,7 @@
                     <div
                         class="bg-background-secondary border border-neutral rounded-lg overflow-hidden flex items-center justify-center h-9 w-9">
                         @if($method->meta?->icon)
-                        <img src="{{ $method->meta->icon }}" alt="{{ $method->name }} Icon"
+                        <img src="{{ $method->meta->icon }}" alt="{{ $method->name }} {{ __('common.icon') }}"
                             class="h-9 w-9 object-contain" />
                         @else
                         <x-ri-secure-payment-line class="size-5 text-primary" />
@@ -153,7 +153,7 @@
                 @if($selectedMethod === 'credit' && $credit && $credit->amount >= $invoice->formattedRemaining->total)
                 {{ __('invoices.apply_credits_and_pay') }}
                 @elseif($selectedMethod === 'credit' && $credit)
-                {{ __('invoices.apply_credit_and_continue', ['amount' => $credit->formattedAmount]) }}
+                {{ __('invoices.apply_credits_and_continue', ['amount' => $credit->formattedAmount]) }}
                 @else
                 {{ __('invoices.pay_now', ['amount' => $invoice->formattedRemaining]) }}
                 @endif

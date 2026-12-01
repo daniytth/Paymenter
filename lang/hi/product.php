@@ -27,4 +27,6 @@ return [
     'tos' => 'मैं सहमत हूँ ',
     'tos_link' => 'सेवा की शर्तें',
     'tos_required' => 'आपको सेवा की शर्तों से सहमत होना होगा',
+    'each' => 'each',
+    'coupon' => 'Coupon',
 ];

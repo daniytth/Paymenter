@@ -22,4 +22,11 @@ return [
     'service' => '서비스',
     'select_service' => '서비스 선택',
     'create' => '생성',
+    'initial_message' => 'Initial message',
+    'ticket_number' => 'Ticket #:id',
+    'statuses' => [
+        'open' => 'Open',
+        'closed' => 'Closed',
+        'replied' => 'Replied',
+    ],
 ];

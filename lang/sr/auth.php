@@ -52,4 +52,5 @@ return [
         'not_received' => 'Ako niste dobili e-poštu, možete zatražiti novi verifikacioni e-mail.',
         'request_another' => 'Pošalji verifikacioni e-mail ponovo',
     ],
+    'remember_me' => 'Remember me',
 ];

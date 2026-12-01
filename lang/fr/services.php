@@ -74,4 +74,6 @@ return [
     'label_modal_title' => 'Modifier L\'étiquette Du Service',
     'update_label' => 'Mettre à Jour L\'étiquette',
 
+    'products' => 'Product(s)',
+    'expires_at' => 'Expires',
 ];

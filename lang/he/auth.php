@@ -52,4 +52,5 @@ return [
         'not_received' => 'אם לא קיבלת קישור לאימות, ביכולתך לבקש אחד נוסף.',
         'request_another' => 'שלח מחדש דוא"ל אימות',
     ],
+    'remember_me' => 'Remember me',
 ];

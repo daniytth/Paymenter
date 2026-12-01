@@ -28,7 +28,7 @@
                         </div>
                     </template>
                     
-                    <span x-text="$store.confirmation.loading ? 'Loading...' : $store.confirmation.confirmText"></span>
+                    <span x-text="$store.confirmation.loading ? {{ json_encode(__('common.loading')) }} : $store.confirmation.confirmText"></span>
                 </x-button.primary>
                 
                 <x-button.danger type="button" 

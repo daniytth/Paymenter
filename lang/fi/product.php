@@ -27,4 +27,6 @@ return [
     'tos' => 'Hyväksyn ',
     'tos_link' => 'käyttöehdot',
     'tos_required' => 'Sinun on hyväksyttävä käyttöehdot',
+    'each' => 'each',
+    'coupon' => 'Coupon',
 ];

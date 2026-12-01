@@ -33,4 +33,11 @@ return [
     'select_service' => 'Wybierz Usługę',
     'create' => 'Utwórz',
     'no_tickets' => 'Nie znaleziono zgłoszeń',
+    'initial_message' => 'Initial message',
+    'ticket_number' => 'Ticket #:id',
+    'statuses' => [
+        'open' => 'Open',
+        'closed' => 'Closed',
+        'replied' => 'Replied',
+    ],
 ];

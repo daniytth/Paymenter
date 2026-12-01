@@ -2,7 +2,7 @@
     @click="theme = theme === 'light' ? 'dark' : (theme === 'dark' ? 'system' : 'light')"
     type="button"
     class="w-10 h-10 flex items-center justify-center rounded-lg hover:bg-neutral transition text-base cursor-pointer"
-    :title="theme === 'system' ? 'System' : (theme === 'dark' ? 'Dark' : 'Light')"
+    :title="({{ json_encode(['system' => __('common.theme.system'), 'dark' => __('common.theme.dark'), 'light' => __('common.theme.light')]) }})[theme]"
 >
     <template x-if="theme === 'light'">
         <x-ri-sun-fill class="size-4" />

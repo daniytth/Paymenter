@@ -54,4 +54,5 @@ return [
     'every_period' => 'Ik pēc :period :unit',
     'price_every_period' => ':price par :period :unit',
     'expires_at' => 'Beidzas',
+    'products' => 'Product(s)',
 ];

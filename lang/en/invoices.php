@@ -73,5 +73,18 @@ return [
     'refund_failed' => 'Refund failed.',
     'refund_via_gateway' => 'Refund via Payment Gateway',
     'deleted_user' => 'Deleted User',
+    'items' => 'Item(s)',
+    'pay' => 'Pay',
+    'processing' => 'Processing...',
+    'statuses' => [
+        'draft' => 'Draft',
+        'paid' => 'Paid',
+        'pending' => 'Pending',
+        'cancelled' => 'Cancelled',
+    ],
+    'adjustment_statuses' => [
+        'active' => 'Active',
+        'voided' => 'Voided',
+    ],
 
 ];

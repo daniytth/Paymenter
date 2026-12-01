@@ -21,11 +21,18 @@ return [
     'close_ticket_already_closed' => 'This ticket is already closed.',
 
     'create_ticket' => 'Create Ticket',
+    'initial_message' => 'Initial message',
+    'ticket_number' => 'Ticket #:id',
     'select_department' => 'Select Department',
     'select_priority' => 'Select Priority',
     'low' => 'Low',
     'medium' => 'Medium',
     'high' => 'High',
+    'statuses' => [
+        'open' => 'Open',
+        'closed' => 'Closed',
+        'replied' => 'Replied',
+    ],
 
     'last_activity' => 'Last activity',
 

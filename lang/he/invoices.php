@@ -72,4 +72,17 @@ return [
     'refund_via_gateway' => 'החזר דרך שער התשלום',
     'deleted_user' => 'משתמש מחוק',
 
+    'items' => 'Item(s)',
+    'pay' => 'Pay',
+    'processing' => 'Processing...',
+    'statuses' => [
+        'paid' => 'Paid',
+        'pending' => 'Pending',
+        'cancelled' => 'Cancelled',
+        'draft' => 'Draft',
+    ],
+    'adjustment_statuses' => [
+        'active' => 'Active',
+        'voided' => 'Voided',
+    ],
 ];

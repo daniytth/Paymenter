@@ -33,4 +33,11 @@ return [
     'select_service' => 'Valitse Palvelu',
     'create' => 'Luo',
     'no_tickets' => 'Tukipyyntöjä ei löytynyt',
+    'initial_message' => 'Initial message',
+    'ticket_number' => 'Ticket #:id',
+    'statuses' => [
+        'open' => 'Open',
+        'closed' => 'Closed',
+        'replied' => 'Replied',
+    ],
 ];

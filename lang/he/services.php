@@ -74,4 +74,6 @@ return [
     'label_modal_title' => 'ערוך תווית שירות',
     'update_label' => 'עדכן תווית',
 
+    'products' => 'Product(s)',
+    'expires_at' => 'Expires',
 ];

@@ -1,6 +1,6 @@
 <div class="container mt-14">
     <div class="bg-primary-800 p-6 rounded-lg mt-2">
-        <h1 class="text-2xl font-semibold">Ticket #{{ $ticket->id }} - {{ $ticket->subject }}</h1>
+        <h1 class="text-2xl font-semibold">{{ __('ticket.ticket_number', ['id' => $ticket->id]) }} - {{ $ticket->subject }}</h1>
 
         <div class="md:grid grid-cols-4 flex flex-col gap-4">
             <div class="md:col-span-3">
@@ -10,7 +10,7 @@
                         @if ($loop->last) x-data x-init="$nextTick(() => $el.scrollIntoView({ block: 'end' }))" @endif>
                         <div class="flex items-center justify-between gap-4">
                             <div class="flex items-center gap-3">
-                                <img src="{{ $message->user->avatar }}" class="size-8 rounded-full border border-neutral bg-background" alt="{{ $message->user->name }} avatar" />
+                                <img src="{{ $message->user->avatar }}" class="size-8 rounded-full border border-neutral bg-background" alt="{{ $message->user->name }} {{ __('navigation.avatar') }}" />
                                 <div class="flex flex-col">
                                     <h2 class="text-lg font-semibold">{{ $message->user->name }}</h2>
                                     <p class="text-sm text-gray-500">{{ $message->created_at->diffForHumans() }}</p>
@@ -172,10 +172,10 @@
                         <h4 class="h-fit">{{ __('ticket.subject') }}:</h4> {{ $ticket->subject }}
                     </div>
                     <div class="font-semibold flex md:flex-col justify-between bg-primary-800 p-2 px-4 rounded-md">
-                        <h4>{{ __('ticket.status') }}:</h4> {{ ucfirst($ticket->status) }}
+                        <h4>{{ __('ticket.status') }}:</h4> {{ __('ticket.statuses.' . $ticket->status) }}
                     </div>
                     <div class="font-semibold flex md:flex-col justify-between bg-primary-800 p-2 px-4 rounded-md">
-                        <h4>{{ __('ticket.priority') }}:</h4> {{ ucfirst($ticket->priority) }}
+                        <h4>{{ __('ticket.priority') }}:</h4> {{ __('ticket.' . $ticket->priority) }}
                     </div>
                     <div class="font-semibold flex md:flex-col justify-between bg-primary-800 p-2 px-4 rounded-md">
                         <h4>{{ __('ticket.created_at') }}:</h4> {{ $ticket->created_at->diffForHumans() }}

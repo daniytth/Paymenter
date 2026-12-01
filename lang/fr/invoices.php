@@ -72,4 +72,17 @@ return [
     'refund_via_gateway' => 'Remboursement via la passerelle de paiement',
     'deleted_user' => 'Utilisateur supprimé',
 
+    'items' => 'Item(s)',
+    'pay' => 'Pay',
+    'processing' => 'Processing...',
+    'statuses' => [
+        'paid' => 'Paid',
+        'pending' => 'Pending',
+        'cancelled' => 'Cancelled',
+        'draft' => 'Draft',
+    ],
+    'adjustment_statuses' => [
+        'active' => 'Active',
+        'voided' => 'Voided',
+    ],
 ];

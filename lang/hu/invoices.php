@@ -72,4 +72,17 @@ return [
     'refund_via_gateway' => 'Visszatérítés a fizetési átjárón keresztül',
     'deleted_user' => 'Törölt felhasználó',
 
+    'items' => 'Item(s)',
+    'pay' => 'Pay',
+    'processing' => 'Processing...',
+    'statuses' => [
+        'paid' => 'Paid',
+        'pending' => 'Pending',
+        'cancelled' => 'Cancelled',
+        'draft' => 'Draft',
+    ],
+    'adjustment_statuses' => [
+        'active' => 'Active',
+        'voided' => 'Voided',
+    ],
 ];

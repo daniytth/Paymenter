@@ -74,4 +74,6 @@ return [
     'label_modal_title' => 'Editar Rótulo Do Serviço',
     'update_label' => 'Atualizar Rótulo',
 
+    'products' => 'Product(s)',
+    'expires_at' => 'Expires',
 ];

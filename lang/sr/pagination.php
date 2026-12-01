@@ -16,4 +16,5 @@ return [
     'previous' => '&laquo; Predhodno',
     'next' => 'Sledeće &raquo;',
 
+    'navigation' => 'Pagination Navigation',
 ];

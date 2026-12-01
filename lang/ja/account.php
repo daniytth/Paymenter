@@ -53,6 +53,7 @@ return [
         'currency' => '通貨',
         'amount' => '金額',
         'payment_gateway' => '決済ゲートウェイ',
+        'amount_placeholder' => 'Amount',
     ],
 
     'notifications' => [
@@ -105,4 +106,10 @@ return [
         'denied' => 'プッシュ通知がブロックされています。ブラウザの設定で許可してください。',
         'subscribed' => 'プッシュ通知は有効です。',
     ],
+    'no_payment_gateways_available' => 'No payment gateways are available.',
+    'qr_code_alt' => 'QR code',
+    'transaction' => 'Transaction: :id',
+    'transaction_id_na' => 'Transaction ID N/A',
+    'using' => 'using',
+    'impersonating' => 'You are currently impersonating',
 ];

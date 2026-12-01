@@ -72,4 +72,17 @@ return [
     'refund_via_gateway' => 'Ödeme Geçidi Üzerinden Iade',
     'deleted_user' => 'Silinmiş kullanıcı',
 
+    'items' => 'Item(s)',
+    'pay' => 'Pay',
+    'processing' => 'Processing...',
+    'statuses' => [
+        'paid' => 'Paid',
+        'pending' => 'Pending',
+        'cancelled' => 'Cancelled',
+        'draft' => 'Draft',
+    ],
+    'adjustment_statuses' => [
+        'active' => 'Active',
+        'voided' => 'Voided',
+    ],
 ];

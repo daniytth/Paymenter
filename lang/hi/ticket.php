@@ -33,4 +33,11 @@ return [
     'select_service' => 'सेवा चुनें',
     'create' => 'बनाएं',
     'no_tickets' => 'कोई टिकट नहीं मिला',
+    'initial_message' => 'Initial message',
+    'ticket_number' => 'Ticket #:id',
+    'statuses' => [
+        'open' => 'Open',
+        'closed' => 'Closed',
+        'replied' => 'Replied',
+    ],
 ];

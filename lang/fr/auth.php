@@ -52,4 +52,5 @@ return [
         'not_received' => 'Si vous n\'avez pas reçu l\'e-mail, vous pouvez demander un autre e-mail de vérification.',
         'request_another' => 'Renvoyer un e-mail de vérification',
     ],
+    'remember_me' => 'Remember me',
 ];

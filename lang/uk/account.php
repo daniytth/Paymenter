@@ -52,6 +52,7 @@ return [
         'currency' => 'Валюта',
         'amount' => 'Сума',
         'payment_gateway' => 'Платіжний шлюз',
+        'amount_placeholder' => 'Amount',
     ],
 
     'notifications' => [
@@ -104,4 +105,10 @@ return [
         'denied' => 'Push-сповіщення заблоковано. Будь ласка, увімкніть їх у налаштуваннях браузера.',
         'subscribed' => 'Push-сповіщення увімкнено.',
     ],
+    'no_payment_gateways_available' => 'No payment gateways are available.',
+    'qr_code_alt' => 'QR code',
+    'transaction' => 'Transaction: :id',
+    'transaction_id_na' => 'Transaction ID N/A',
+    'using' => 'using',
+    'impersonating' => 'You are currently impersonating',
 ];

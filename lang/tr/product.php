@@ -27,4 +27,6 @@ return [
     'tos' => 'Şunu kabul ediyorum: ',
     'tos_link' => 'Hizmet şartları',
     'tos_required' => 'Hizmet şartlarını kabul etmelisiniz',
+    'each' => 'each',
+    'coupon' => 'Coupon',
 ];

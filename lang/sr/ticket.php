@@ -33,4 +33,11 @@ return [
     'select_service' => 'Izaberi Uslugu',
     'create' => 'Kreiraj',
     'no_tickets' => 'Nije pronađen nijedan tiket',
+    'initial_message' => 'Initial message',
+    'ticket_number' => 'Ticket #:id',
+    'statuses' => [
+        'open' => 'Open',
+        'closed' => 'Closed',
+        'replied' => 'Replied',
+    ],
 ];

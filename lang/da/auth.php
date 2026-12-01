@@ -52,4 +52,5 @@ return [
         'not_received' => 'Hvis du ikke modtog et verificeringslink, kan du anmode om en ny.',
         'request_another' => 'Gensend verificeringslink',
     ],
+    'remember_me' => 'Remember me',
 ];

@@ -52,4 +52,5 @@ return [
         'not_received' => 'Hvis du ikke mottok e-posten, kan du be om en ny bekreftelses-e-post.',
         'request_another' => 'Send bekreftelses-e-post på nytt',
     ],
+    'remember_me' => 'Remember me',
 ];

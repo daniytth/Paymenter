@@ -52,6 +52,7 @@ return [
         'currency' => '貨幣',
         'amount' => '金額',
         'payment_gateway' => '支付閘道',
+        'amount_placeholder' => 'Amount',
     ],
 
     'notifications' => [
@@ -104,4 +105,10 @@ return [
         'denied' => '推播通知已被封鎖。請在您的瀏覽器設定中開啟。',
         'subscribed' => '已啟用推播通知',
     ],
+    'no_payment_gateways_available' => 'No payment gateways are available.',
+    'qr_code_alt' => 'QR code',
+    'transaction' => 'Transaction: :id',
+    'transaction_id_na' => 'Transaction ID N/A',
+    'using' => 'using',
+    'impersonating' => 'You are currently impersonating',
 ];

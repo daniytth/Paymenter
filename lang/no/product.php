@@ -27,4 +27,6 @@ return [
     'tos' => 'Jeg samtykker til ',
     'tos_link' => 'Vilkår for bruk',
     'tos_required' => 'Du må godta vilkårene for bruk',
+    'each' => 'each',
+    'coupon' => 'Coupon',
 ];

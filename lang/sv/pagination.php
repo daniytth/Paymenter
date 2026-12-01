@@ -16,4 +16,5 @@ return [
     'previous' => '&laquo; Föregående',
     'next' => 'Nästa &raquo;',
 
+    'navigation' => 'Pagination Navigation',
 ];

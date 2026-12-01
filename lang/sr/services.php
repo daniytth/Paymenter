@@ -74,4 +74,6 @@ return [
     'label_modal_title' => 'Izmeni Oznaku Usluge',
     'update_label' => 'Ažuriraj Oznaku',
 
+    'products' => 'Product(s)',
+    'expires_at' => 'Expires',
 ];

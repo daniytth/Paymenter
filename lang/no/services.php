@@ -74,4 +74,6 @@ return [
     'label_modal_title' => 'Rediger Tjenesteetikett',
     'update_label' => 'Oppdater Etikett',
 
+    'products' => 'Product(s)',
+    'expires_at' => 'Expires',
 ];

@@ -27,4 +27,6 @@ return [
     'tos' => '私は',
     'tos_link' => '利用規約',
     'tos_required' => '利用規約に同意する必要があります',
+    'each' => 'each',
+    'coupon' => 'Coupon',
 ];

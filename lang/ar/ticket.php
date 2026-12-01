@@ -33,4 +33,11 @@ return [
     'select_service' => 'اختر الخدمة',
     'create' => 'أنشئ',
     'no_tickets' => 'لا توجد تذاكر',
+    'initial_message' => 'Initial message',
+    'ticket_number' => 'Ticket #:id',
+    'statuses' => [
+        'open' => 'Open',
+        'closed' => 'Closed',
+        'replied' => 'Replied',
+    ],
 ];

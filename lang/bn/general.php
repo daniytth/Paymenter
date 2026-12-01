@@ -33,4 +33,9 @@ return [
 
     'all_rights_reserved' => 'সর্বস্বত্ব সংরক্ষিত।',
     'update' => 'আপডেট করুন',
+    'saved' => 'Saved!',
+    'select_plan' => 'Select a plan',
+    'copyright' => '© :year :app_name. | All rights reserved.',
+    'powered_by' => 'Powered by',
+    'not_available' => 'N/A',
 ];

@@ -52,4 +52,5 @@ return [
         'not_received' => 'Om du inte fick e-postmeddelandet kan du begära ett nytt verifieringsmail.',
         'request_another' => 'Skicka verifieringsmail igen',
     ],
+    'remember_me' => 'Remember me',
 ];

@@ -52,4 +52,5 @@ return [
         'not_received' => 'Doğrulama e-postasını almadıysanız yeniden gönderilmesini talep edebilirsiniz.',
         'request_another' => 'Doğrulama e-postasını yeniden gönder',
     ],
+    'remember_me' => 'Remember me',
 ];

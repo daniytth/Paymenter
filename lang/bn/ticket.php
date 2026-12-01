@@ -27,4 +27,11 @@ return [
     'service' => 'পরিষেবা',
     'select_service' => 'পরিষেবা নির্বাচন করুন',
     'create' => 'তৈরি করুন',
+    'initial_message' => 'Initial message',
+    'ticket_number' => 'Ticket #:id',
+    'statuses' => [
+        'open' => 'Open',
+        'closed' => 'Closed',
+        'replied' => 'Replied',
+    ],
 ];

@@ -33,4 +33,11 @@ return [
     'select_service' => 'サービスを選択',
     'create' => '作成',
     'no_tickets' => 'チケットが見つかりません',
+    'initial_message' => 'Initial message',
+    'ticket_number' => 'Ticket #:id',
+    'statuses' => [
+        'open' => 'Open',
+        'closed' => 'Closed',
+        'replied' => 'Replied',
+    ],
 ];

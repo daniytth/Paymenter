@@ -52,4 +52,5 @@ return [
         'not_received' => 'Ha nem kaptál megerősítő e-mailt, itt kérhetsz egy másikat.',
         'request_another' => 'Megerősítő e-mail újraküldése',
     ],
+    'remember_me' => 'Remember me',
 ];

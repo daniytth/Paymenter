@@ -33,4 +33,11 @@ return [
     'select_service' => 'Hizmet Seç',
     'create' => 'Oluştur',
     'no_tickets' => 'Destek talebi bulunamadı',
+    'initial_message' => 'Initial message',
+    'ticket_number' => 'Ticket #:id',
+    'statuses' => [
+        'open' => 'Open',
+        'closed' => 'Closed',
+        'replied' => 'Replied',
+    ],
 ];

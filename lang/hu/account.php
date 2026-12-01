@@ -53,6 +53,7 @@ return [
         'currency' => 'Pénznem',
         'amount' => 'Mennyiség',
         'payment_gateway' => 'Fizetési Mód',
+        'amount_placeholder' => 'Amount',
     ],
 
     'notifications' => [
@@ -105,4 +106,10 @@ return [
         'denied' => 'A Push értesítések le vannak tiltva. Kérjük, engedélyezd őket a böngésző beállításaiban.',
         'subscribed' => 'A Push értesítések bekapcsolva.',
     ],
+    'no_payment_gateways_available' => 'No payment gateways are available.',
+    'qr_code_alt' => 'QR code',
+    'transaction' => 'Transaction: :id',
+    'transaction_id_na' => 'Transaction ID N/A',
+    'using' => 'using',
+    'impersonating' => 'You are currently impersonating',
 ];

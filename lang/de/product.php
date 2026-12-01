@@ -27,4 +27,6 @@ return [
     'tos' => 'Ich Stimme Folgendem Zu ',
     'tos_link' => 'Nutzungsbedingungen',
     'tos_required' => 'Du musst die Nutzungsbedingungen akzeptieren',
+    'each' => 'each',
+    'coupon' => 'Coupon',
 ];

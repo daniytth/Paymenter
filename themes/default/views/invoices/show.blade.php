@@ -68,15 +68,15 @@
                     @endif
                     <x-button.primary wire:click="$set('showPayModal', true)" class="mt-3 font-sans"
                         wire:loading.attr="disabled" wire:target="$set('showPayModal')">
-                        <span wire:loading wire:target="pay">Processing...</span>
-                        <span wire:loading.remove wire:target="pay">Pay</span>
+                        <span wire:loading wire:target="pay">{{ __('invoices.processing') }}</span>
+                        <span wire:loading.remove wire:target="pay">{{ __('invoices.pay') }}</span>
                     </x-button.primary>
                 </div>
                 @endif
                 @else
                 <span
                     class="inline-flex self-start items-center border border-muted px-3 py-1 text-xs font-bold uppercase tracking-widest text-muted sm:self-auto">
-                    {{ ucfirst($invoice->status) }}
+                    {{ __('invoices.statuses.' . $invoice->status) }}
                 </span>
                 @endif
             </div>
@@ -322,7 +322,7 @@
                                 </td>
                                 <td class="py-4 font-normal whitespace-nowrap">
                                     <span class="{{ $note->status === \App\Enums\AdjustmentNoteStatus::Voided ? 'text-error line-through' : 'text-success' }}">
-                                        {{ ucfirst($note->status instanceof \App\Enums\AdjustmentNoteStatus ? $note->status->value : $note->status) }}
+                                        {{ __('invoices.adjustment_statuses.' . ($note->status instanceof \App\Enums\AdjustmentNoteStatus ? $note->status->value : $note->status)) }}
                                     </span>
                                 </td>
                                 <td class="py-4 font-normal">

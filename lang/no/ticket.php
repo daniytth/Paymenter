@@ -33,4 +33,11 @@ return [
     'select_service' => 'Velg Tjeneste',
     'create' => 'Opprett',
     'no_tickets' => 'Ingen supporthenvendelser funnet',
+    'initial_message' => 'Initial message',
+    'ticket_number' => 'Ticket #:id',
+    'statuses' => [
+        'open' => 'Open',
+        'closed' => 'Closed',
+        'replied' => 'Replied',
+    ],
 ];

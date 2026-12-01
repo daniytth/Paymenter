@@ -17,6 +17,8 @@ return [
     'apply' => 'Apply',
     'price' => 'Price',
     'setup_fee' => 'Setup fee',
+    'each' => 'each',
+    'coupon' => 'Coupon',
 
     'in_stock' => 'In stock',
     'out_of_stock' => 'Product :product is out of stock',

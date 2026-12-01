@@ -52,4 +52,5 @@ return [
         'not_received' => 'メールが届いていない場合は、確認メールを再送信できます。',
         'request_another' => '確認メールを再送信',
     ],
+    'remember_me' => 'Remember me',
 ];

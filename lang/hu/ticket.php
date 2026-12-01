@@ -33,4 +33,11 @@ return [
     'select_service' => 'Szolgáltatás Kiválasztása',
     'create' => 'Létrehozás',
     'no_tickets' => 'Nem található ügyfélszolgálati jegy',
+    'initial_message' => 'Initial message',
+    'ticket_number' => 'Ticket #:id',
+    'statuses' => [
+        'open' => 'Open',
+        'closed' => 'Closed',
+        'replied' => 'Replied',
+    ],
 ];

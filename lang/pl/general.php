@@ -36,4 +36,10 @@ return [
     'all_rights_reserved' => 'Wszelkie prawa zastrzeżone.',
     'update' => 'Aktualizuj',
     'save' => 'Zapisz',
+    'view' => 'View',
+    'saved' => 'Saved!',
+    'select_plan' => 'Select a plan',
+    'copyright' => '© :year :app_name. | All rights reserved.',
+    'powered_by' => 'Powered by',
+    'not_available' => 'N/A',
 ];

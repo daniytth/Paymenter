@@ -52,4 +52,5 @@ return [
         'not_received' => '如果您沒有收到電子郵件，您可以要求重新發送驗證郵件。',
         'request_another' => '重新發送驗證郵件',
     ],
+    'remember_me' => 'Remember me',
 ];

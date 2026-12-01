@@ -69,7 +69,7 @@
                 <div class="hidden lg:flex">
                     <x-dropdown :showArrow="false">
                         <x-slot:trigger>
-                            <img src="{{ auth()->user()->avatar }}" class="size-8 rounded-full border border-neutral bg-background" alt="avatar" />
+                            <img src="{{ auth()->user()->avatar }}" class="size-8 rounded-full border border-neutral bg-background" alt="{{ __('navigation.avatar') }}" />
                         </x-slot:trigger>
                         <x-slot:content>
                             <div class="flex flex-col p-2">
@@ -104,7 +104,7 @@
                 <button
                     @click="slideOverOpen = !slideOverOpen"
                     class="relative w-10 h-10 flex lg:hidden items-center justify-center rounded-lg hover:bg-neutral transition"
-                    aria-label="Toggle Menu">
+                    aria-label="{{ __('navigation.toggle_menu') }}">
 
                     <span
                         x-show="!slideOverOpen"
@@ -163,8 +163,8 @@
                                 x-cloak
                                 class="relative">
 
-                                <button @click="userPanelOpen = true" aria-label="Open user menu" class="flex gap-4 items-center justify-start">
-                                    <img src="{{ auth()->user()->avatar }}" class="size-10 rounded-full border border-neutral bg-background" alt="avatar" />
+                                <button @click="userPanelOpen = true" aria-label="{{ __('navigation.open_user_menu') }}" class="flex gap-4 items-center justify-start">
+                                    <img src="{{ auth()->user()->avatar }}" class="size-10 rounded-full border border-neutral bg-background" alt="{{ __('navigation.avatar') }}" />
                                     <div class="flex flex-col items-start gap-0.5">
                                         <span class="font-bold text-md">{{ auth()->user()->name }}</span>
                                         <span class="text-sm text-base/70">{{ auth()->user()->email }}</span>
@@ -198,7 +198,7 @@
                                     aria-modal="true">
                                     <div class="bg-background-secondary shadow-lg rounded-t-2xl border border-neutral p-6">
                                         <div class="flex gap-4 items-center justify-start">
-                                            <img src="{{ auth()->user()->avatar }}" class="size-12 rounded-full border border-neutral bg-background" alt="avatar" />
+                                            <img src="{{ auth()->user()->avatar }}" class="size-12 rounded-full border border-neutral bg-background" alt="{{ __('navigation.avatar') }}" />
                                             <div class="flex flex-col gap-0.5">
                                                 <span class="font-bold text-lg">{{ auth()->user()->name }}</span>
                                                 <span class="text-sm text-base/70">{{ auth()->user()->email }}</span>

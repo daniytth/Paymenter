@@ -74,4 +74,6 @@ return [
     'label_modal_title' => 'تعديل تسمية الخدمة',
     'update_label' => 'تحديث التسمية',
 
+    'products' => 'Product(s)',
+    'expires_at' => 'Expires',
 ];

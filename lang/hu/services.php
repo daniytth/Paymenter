@@ -74,4 +74,6 @@ return [
     'label_modal_title' => 'Szolgáltatás Címkéjének Szerkesztése',
     'update_label' => 'Címke Frissítése',
 
+    'products' => 'Product(s)',
+    'expires_at' => 'Expires',
 ];

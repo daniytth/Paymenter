@@ -51,6 +51,7 @@ return [
 
         'currency' => 'Currency',
         'amount' => 'Amount',
+        'amount_placeholder' => 'Amount',
         'payment_gateway' => 'Payment gateway',
     ],
 
@@ -70,6 +71,11 @@ return [
     'credit_deposit' => 'Credit deposit (:currency)',
 
     'payment_methods' => 'Payment Methods',
+    'no_payment_gateways_available' => 'No payment gateways are available.',
+    'qr_code_alt' => 'QR code',
+    'transaction' => 'Transaction: :id',
+    'transaction_id_na' => 'Transaction ID N/A',
+    'using' => 'using',
     'recent_transactions' => 'Recent Transactions',
     'saved_payment_methods' => 'Saved Payment Methods',
     'setup_payment_method' => 'Set up a new payment method',
@@ -105,4 +111,6 @@ return [
         'denied' => 'Push notifications are blocked. Please enable them in your browser settings.',
         'subscribed' => 'Push notifications are enabled.',
     ],
+
+    'impersonating' => 'You are currently impersonating',
 ];

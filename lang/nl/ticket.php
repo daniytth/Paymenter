@@ -33,4 +33,11 @@ return [
     'select_service' => 'Selecteer Dienst',
     'create' => 'Aanmaken',
     'no_tickets' => 'Geen tickets gevonden',
+    'initial_message' => 'Initial message',
+    'ticket_number' => 'Ticket #:id',
+    'statuses' => [
+        'open' => 'Open',
+        'closed' => 'Closed',
+        'replied' => 'Replied',
+    ],
 ];

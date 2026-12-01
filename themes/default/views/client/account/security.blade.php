@@ -134,7 +134,7 @@
             <x-modal :title="__('account.two_factor_authentication_enable')" open="true">
                 <p class="text-primary-100">{{ __('account.two_factor_authentication_enable_description') }}</p>
                 <div class="flex flex-col items-center mt-4">
-                    <img src="{{ $twoFactorData['image'] }}" alt="QR code" class="w-64 h-64" />
+                    <img src="{{ $twoFactorData['image'] }}" alt="{{ __('account.qr_code_alt') }}" class="w-64 h-64" />
                     <p class="text-primary-400 mt-2 text-sm text-center">
                         {{ __('account.two_factor_authentication_secret') }}<br />{{ $twoFactorData['secret'] }}</p>
                 </div>

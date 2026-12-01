@@ -74,4 +74,6 @@ return [
     'label_modal_title' => 'Редагувати етикетку послуги',
     'update_label' => 'Оновити етикетку',
 
+    'products' => 'Product(s)',
+    'expires_at' => 'Expires',
 ];

@@ -27,4 +27,6 @@ return [
     'tos' => 'אני מסכים ל-',
     'tos_link' => 'תנאי שימוש',
     'tos_required' => 'עליך לאשר את תנאי השימוש',
+    'each' => 'each',
+    'coupon' => 'Coupon',
 ];

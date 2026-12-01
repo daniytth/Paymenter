@@ -27,4 +27,6 @@ return [
     'tos' => 'Ik ga akkoord met de ',
     'tos_link' => 'Algemene voorwaarden',
     'tos_required' => 'Je moet akkoord gaan met de algemene voorwaarden',
+    'each' => 'each',
+    'coupon' => 'Coupon',
 ];

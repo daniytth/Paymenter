@@ -74,4 +74,6 @@ return [
     'label_modal_title' => 'Dienstlabel Bewerken',
     'update_label' => 'Label Bijwerken',
 
+    'products' => 'Product(s)',
+    'expires_at' => 'Expires',
 ];

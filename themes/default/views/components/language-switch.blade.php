@@ -5,5 +5,5 @@
         'value' => $code,
         'label' => $locale
     ])->values()->toArray()"
-    placeholder="Select language"
+    :placeholder="__('common.select_language')"
 />

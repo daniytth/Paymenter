@@ -52,6 +52,7 @@ return [
         'currency' => 'Währung',
         'amount' => 'Betrag',
         'payment_gateway' => 'Zahlungs-Gateway',
+        'amount_placeholder' => 'Amount',
     ],
 
     'notifications' => [
@@ -104,4 +105,10 @@ return [
         'denied' => 'Push-Mitteilungen sind gesperrt. Bitte aktiviere sie in deinen Browser-Einstellungen.',
         'subscribed' => 'Push-Mitteilungen sind aktiviert.',
     ],
+    'no_payment_gateways_available' => 'No payment gateways are available.',
+    'qr_code_alt' => 'QR code',
+    'transaction' => 'Transaction: :id',
+    'transaction_id_na' => 'Transaction ID N/A',
+    'using' => 'using',
+    'impersonating' => 'You are currently impersonating',
 ];

@@ -71,4 +71,17 @@ return [
     'refund_failed' => 'Atmaksa neizdevās.',
     'refund_via_gateway' => 'Atmaksa caur maksājumu vārteju',
     'deleted_user' => 'Dzēsts lietotājs',
+    'items' => 'Item(s)',
+    'pay' => 'Pay',
+    'processing' => 'Processing...',
+    'statuses' => [
+        'paid' => 'Paid',
+        'pending' => 'Pending',
+        'cancelled' => 'Cancelled',
+        'draft' => 'Draft',
+    ],
+    'adjustment_statuses' => [
+        'active' => 'Active',
+        'voided' => 'Voided',
+    ],
 ];

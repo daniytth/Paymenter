@@ -71,4 +71,17 @@ return [
     'refund_failed' => '환불에 실패했습니다.',
     'refund_via_gateway' => '결제 게이트웨이를 통한 환불',
     'deleted_user' => '삭제된 사용자',
+    'items' => 'Item(s)',
+    'pay' => 'Pay',
+    'processing' => 'Processing...',
+    'statuses' => [
+        'paid' => 'Paid',
+        'pending' => 'Pending',
+        'cancelled' => 'Cancelled',
+        'draft' => 'Draft',
+    ],
+    'adjustment_statuses' => [
+        'active' => 'Active',
+        'voided' => 'Voided',
+    ],
 ];

@@ -53,6 +53,7 @@ return [
         'currency' => 'मुद्रा',
         'amount' => 'राशि',
         'payment_gateway' => 'भुगतान गेटवे',
+        'amount_placeholder' => 'Amount',
     ],
 
     'notifications' => [
@@ -105,4 +106,10 @@ return [
         'denied' => 'पुश सूचनाएँ अवरुद्ध हैं। कृपया उन्हें अपने ब्राउज़र सेटिंग्स में सक्षम करें।',
         'subscribed' => 'पुश सूचनाएँ सक्षम हैं।',
     ],
+    'no_payment_gateways_available' => 'No payment gateways are available.',
+    'qr_code_alt' => 'QR code',
+    'transaction' => 'Transaction: :id',
+    'transaction_id_na' => 'Transaction ID N/A',
+    'using' => 'using',
+    'impersonating' => 'You are currently impersonating',
 ];

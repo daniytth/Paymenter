@@ -33,4 +33,11 @@ return [
     'select_service' => 'Välj Tjänst',
     'create' => 'Skapa',
     'no_tickets' => 'Inga ärenden hittades',
+    'initial_message' => 'Initial message',
+    'ticket_number' => 'Ticket #:id',
+    'statuses' => [
+        'open' => 'Open',
+        'closed' => 'Closed',
+        'replied' => 'Replied',
+    ],
 ];

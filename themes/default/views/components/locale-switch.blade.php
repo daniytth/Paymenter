@@ -15,17 +15,17 @@
     <x-slot:content>
         @if(count($locales) > 1)
         <div>
-            <strong class="block p-2 text-xs font-semibold uppercase text-base/50"> Language </strong>
+            <strong class="block p-2 text-xs font-semibold uppercase text-base/50"> {{ __('common.language') }} </strong>
             <x-select wire:model.live="currentLocale" :options="collect($locales)->map(fn($code) => [
                 'value' => $code,
                 'label' => config('app.available_locales')[$code] ?? $code
-                ])->values()->toArray()" placeholder="Select language" />
+                ])->values()->toArray()" :placeholder="__('common.select_language')" />
         </div>
         @endif
         @if(count($this->currencies) > 1 && Cart::items()->isEmpty())
         <div>
-            <strong class="block p-2 text-xs font-semibold uppercase text-base/50"> Currency </strong>
-            <x-select wire:model.live="currentCurrency" :options="$this->currencies" placeholder="Select currency" />
+            <strong class="block p-2 text-xs font-semibold uppercase text-base/50"> {{ __('common.currency') }} </strong>
+            <x-select wire:model.live="currentCurrency" :options="$this->currencies" :placeholder="__('common.select_currency')" />
         </div>
         @endif
     </x-slot:content>

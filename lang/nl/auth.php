@@ -52,4 +52,5 @@ return [
         'not_received' => 'Als je de e-mail niet hebt ontvangen, kun je nog een verificatielink aanvragen.',
         'request_another' => 'Verificatie-e-mail opnieuw versturen',
     ],
+    'remember_me' => 'Remember me',
 ];

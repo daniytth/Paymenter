@@ -17,7 +17,7 @@
         </div>
     </template>
 
-    <x-button.danger wire:confirm="Are you sure?" wire:click="cancelService">
+    <x-button.danger wire:confirm="{{ __('common.are_you_sure') }}" wire:click="cancelService">
         {{ __('services.cancel') }}
     </x-button.danger>
 </div>

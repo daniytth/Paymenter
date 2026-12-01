@@ -52,4 +52,5 @@ return [
         'not_received' => 'Ja neesat saņēmis e-pastu, varat pieprasīt vēl vienu verifikācijas e-pastu.',
         'request_another' => 'Nosūtīt verifikācijas e-pastu vēlreiz',
     ],
+    'remember_me' => 'Remember me',
 ];

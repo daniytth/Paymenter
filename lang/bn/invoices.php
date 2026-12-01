@@ -49,4 +49,17 @@ return [
     'refund_success' => 'ফেরত সফলভাবে প্রক্রিয়া করা হয়েছে।',
     'refund_failed' => 'ফেরত ব্যর্থ হয়েছে।',
     'deleted_user' => 'মুছে ফেলা ব্যবহারকারী',
+    'items' => 'Item(s)',
+    'pay' => 'Pay',
+    'processing' => 'Processing...',
+    'statuses' => [
+        'paid' => 'Paid',
+        'pending' => 'Pending',
+        'cancelled' => 'Cancelled',
+        'draft' => 'Draft',
+    ],
+    'adjustment_statuses' => [
+        'active' => 'Active',
+        'voided' => 'Voided',
+    ],
 ];

@@ -33,4 +33,11 @@ return [
     'select_service' => 'Vælg Service',
     'create' => 'Opret',
     'no_tickets' => 'Ingen Tickets Fundet',
+    'initial_message' => 'Initial message',
+    'ticket_number' => 'Ticket #:id',
+    'statuses' => [
+        'open' => 'Open',
+        'closed' => 'Closed',
+        'replied' => 'Replied',
+    ],
 ];

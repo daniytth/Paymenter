@@ -52,6 +52,7 @@ return [
         'currency' => 'العملة',
         'amount' => 'المبلغ',
         'payment_gateway' => 'بوابة الدفع',
+        'amount_placeholder' => 'Amount',
     ],
 
     'notifications' => [
@@ -104,4 +105,10 @@ return [
         'denied' => 'الإشعارات محظورة. الرجاء تمكينها في إعدادات المتصفح الخاص بك.',
         'subscribed' => 'تم تمكين الإشعارات.',
     ],
+    'no_payment_gateways_available' => 'No payment gateways are available.',
+    'qr_code_alt' => 'QR code',
+    'transaction' => 'Transaction: :id',
+    'transaction_id_na' => 'Transaction ID N/A',
+    'using' => 'using',
+    'impersonating' => 'You are currently impersonating',
 ];

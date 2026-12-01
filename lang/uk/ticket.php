@@ -33,4 +33,11 @@ return [
     'select_service' => 'Оберіть послугу',
     'create' => 'Створити',
     'no_tickets' => 'Заявок не знайдено',
+    'initial_message' => 'Initial message',
+    'ticket_number' => 'Ticket #:id',
+    'statuses' => [
+        'open' => 'Open',
+        'closed' => 'Closed',
+        'replied' => 'Replied',
+    ],
 ];

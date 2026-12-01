@@ -52,6 +52,7 @@ return [
         'currency' => 'Moeda',
         'amount' => 'Valor',
         'payment_gateway' => 'Gateway De Pagamento',
+        'amount_placeholder' => 'Amount',
     ],
 
     'notifications' => [
@@ -104,4 +105,10 @@ return [
         'denied' => 'As notificações push estão bloqueadas. Por favor, ative-as nas configurações do seu navegador.',
         'subscribed' => 'As notificações push estão ativadas.',
     ],
+    'no_payment_gateways_available' => 'No payment gateways are available.',
+    'qr_code_alt' => 'QR code',
+    'transaction' => 'Transaction: :id',
+    'transaction_id_na' => 'Transaction ID N/A',
+    'using' => 'using',
+    'impersonating' => 'You are currently impersonating',
 ];

@@ -56,4 +56,5 @@ return [
     'price_every_period' => ':price প্রতি :period :unit',
     'price_one_time' => ':price একবার',
     'expires_at' => 'মেয়াদ শেষ হবে',
+    'products' => 'Product(s)',
 ];

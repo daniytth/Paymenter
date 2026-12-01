@@ -72,4 +72,17 @@ return [
     'refund_via_gateway' => 'Pengembalian Dana melalui Gateway Pembayaran',
     'deleted_user' => 'Pengguna Dihapus',
 
+    'items' => 'Item(s)',
+    'pay' => 'Pay',
+    'processing' => 'Processing...',
+    'statuses' => [
+        'paid' => 'Paid',
+        'pending' => 'Pending',
+        'cancelled' => 'Cancelled',
+        'draft' => 'Draft',
+    ],
+    'adjustment_statuses' => [
+        'active' => 'Active',
+        'voided' => 'Voided',
+    ],
 ];

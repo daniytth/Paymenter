@@ -52,4 +52,5 @@ return [
         'not_received' => '이메일을 받지 못했다면 새 인증 이메일을 요청할 수 있습니다.',
         'request_another' => '인증 이메일 재전송',
     ],
+    'remember_me' => 'Remember me',
 ];

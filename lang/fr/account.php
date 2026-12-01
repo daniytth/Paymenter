@@ -53,6 +53,7 @@ return [
         'currency' => 'Devise',
         'amount' => 'Montant',
         'payment_gateway' => 'Passerelle De Paiement',
+        'amount_placeholder' => 'Amount',
     ],
 
     'notifications' => [
@@ -105,4 +106,10 @@ return [
         'denied' => 'Les notifications push sont bloquées. Veuillez les activer dans les paramètres de votre navigateur.',
         'subscribed' => 'Les notifications push sont activées.',
     ],
+    'no_payment_gateways_available' => 'No payment gateways are available.',
+    'qr_code_alt' => 'QR code',
+    'transaction' => 'Transaction: :id',
+    'transaction_id_na' => 'Transaction ID N/A',
+    'using' => 'using',
+    'impersonating' => 'You are currently impersonating',
 ];

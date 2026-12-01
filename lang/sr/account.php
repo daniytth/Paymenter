@@ -52,6 +52,7 @@ return [
         'currency' => 'Valuta',
         'amount' => 'Iznos',
         'payment_gateway' => 'Platni Promet',
+        'amount_placeholder' => 'Amount',
     ],
 
     'notifications' => [
@@ -104,4 +105,10 @@ return [
         'denied' => 'Push obaveštenja su blokirana. Molimo vas da ih omogućite u postavkama svog pretraživača.',
         'subscribed' => 'Push obaveštenja su omogućena.',
     ],
+    'no_payment_gateways_available' => 'No payment gateways are available.',
+    'qr_code_alt' => 'QR code',
+    'transaction' => 'Transaction: :id',
+    'transaction_id_na' => 'Transaction ID N/A',
+    'using' => 'using',
+    'impersonating' => 'You are currently impersonating',
 ];

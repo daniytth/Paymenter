@@ -27,4 +27,6 @@ return [
     'tos' => 'J’accepte les ',
     'tos_link' => 'Conditions Générales de Vente',
     'tos_required' => 'Vous devez accepter nos Conditions Générales de Vente.',
+    'each' => 'each',
+    'coupon' => 'Coupon',
 ];

@@ -74,4 +74,6 @@ return [
     'label_modal_title' => 'सेवा लेबल संपादित करें',
     'update_label' => 'लेबल अपडेट करें',
 
+    'products' => 'Product(s)',
+    'expires_at' => 'Expires',
 ];

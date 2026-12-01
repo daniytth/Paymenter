@@ -74,4 +74,6 @@ return [
     'label_modal_title' => 'サービスのラベルを編集',
     'update_label' => 'ラベルを更新',
 
+    'products' => 'Product(s)',
+    'expires_at' => 'Expires',
 ];

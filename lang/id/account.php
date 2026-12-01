@@ -53,6 +53,7 @@ return [
         'currency' => 'Mata Uang',
         'amount' => 'Jumlah',
         'payment_gateway' => 'Gerbang pembayaran',
+        'amount_placeholder' => 'Amount',
     ],
 
     'notifications' => [
@@ -105,4 +106,10 @@ return [
         'denied' => 'Notifikasi push diblokir. Silakan aktifkan di pengaturan browser Anda.',
         'subscribed' => 'Notifikasi push diaktifkan.',
     ],
+    'no_payment_gateways_available' => 'No payment gateways are available.',
+    'qr_code_alt' => 'QR code',
+    'transaction' => 'Transaction: :id',
+    'transaction_id_na' => 'Transaction ID N/A',
+    'using' => 'using',
+    'impersonating' => 'You are currently impersonating',
 ];

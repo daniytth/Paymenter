@@ -74,4 +74,6 @@ return [
     'label_modal_title' => 'Muokkaa Palvelun Nimikettä',
     'update_label' => 'Päivitä Nimike',
 
+    'products' => 'Product(s)',
+    'expires_at' => 'Expires',
 ];

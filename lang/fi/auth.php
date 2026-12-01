@@ -52,4 +52,5 @@ return [
         'not_received' => 'Jos et ole saanut sähköpostia, voit pyytää toisen vahvistussähköpostin.',
         'request_another' => 'Lähetä vahvistussähköposti uudelleen',
     ],
+    'remember_me' => 'Remember me',
 ];

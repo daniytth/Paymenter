@@ -54,7 +54,7 @@
                         [&::-webkit-slider-thumb]:focus:ring-0 [&::-moz-range-thumb]:h-5 [&::-moz-range-thumb]:w-5
                         [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:bg-base [&::-moz-range-thumb]:border-none
                         [&::-moz-range-thumb]:shadow-none [&::-moz-range-thumb]:focus:ring-0
-                    " type="range" min="0" :max="options.length - 1" x-model="selectedOption" @input="setOptionValue(selectedOption)" aria-label="Option Slider" name="{{ $name }}" id="{{ $name }}" />
+                    " type="range" min="0" :max="options.length - 1" x-model="selectedOption" @input="setOptionValue(selectedOption)" aria-label="{{ __('common.option_slider') }}" name="{{ $name }}" id="{{ $name }}" />
                 </div>
                 <!-- Options -->
                 <ul class="flex justify-between text-xs font-medium text-light px-2.5">

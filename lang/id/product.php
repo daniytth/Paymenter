@@ -27,4 +27,6 @@ return [
     'tos' => 'Saya Setuju Dengan ',
     'tos_link' => 'Syarat dan Ketentuan',
     'tos_required' => 'Anda harus menyetujui persyaratan layanan',
+    'each' => 'each',
+    'coupon' => 'Coupon',
 ];

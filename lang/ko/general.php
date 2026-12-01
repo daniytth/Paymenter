@@ -33,4 +33,9 @@ return [
 
     'all_rights_reserved' => '모든 권리 보유.',
     'update' => '업데이트',
+    'saved' => 'Saved!',
+    'select_plan' => 'Select a plan',
+    'copyright' => '© :year :app_name. | All rights reserved.',
+    'powered_by' => 'Powered by',
+    'not_available' => 'N/A',
 ];

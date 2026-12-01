@@ -36,4 +36,10 @@ return [
     'all_rights_reserved' => 'כל הזכויות שמורות.',
     'update' => 'עדכון',
     'save' => 'שמור',
+    'view' => 'View',
+    'saved' => 'Saved!',
+    'select_plan' => 'Select a plan',
+    'copyright' => '© :year :app_name. | All rights reserved.',
+    'powered_by' => 'Powered by',
+    'not_available' => 'N/A',
 ];

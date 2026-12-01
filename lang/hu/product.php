@@ -27,4 +27,6 @@ return [
     'tos' => 'Elfogadom a(z) ',
     'tos_link' => 'Általános Szerződési Feltételek',
     'tos_required' => 'El kell fogadnod az Általános szerződési feltételeket',
+    'each' => 'each',
+    'coupon' => 'Coupon',
 ];

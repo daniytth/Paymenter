@@ -33,4 +33,11 @@ return [
     'select_service' => '選擇服務',
     'create' => '建立',
     'no_tickets' => '找不到服務單',
+    'initial_message' => 'Initial message',
+    'ticket_number' => 'Ticket #:id',
+    'statuses' => [
+        'open' => 'Open',
+        'closed' => 'Closed',
+        'replied' => 'Replied',
+    ],
 ];

@@ -27,4 +27,6 @@ return [
     'tos' => 'Slažem se sa ',
     'tos_link' => 'Uslovima korišćenja',
     'tos_required' => 'Potrebno je da prihvatite Uslove korišćenja',
+    'each' => 'each',
+    'coupon' => 'Coupon',
 ];

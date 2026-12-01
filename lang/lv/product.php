@@ -26,4 +26,6 @@ return [
     'tos' => 'Es piekrītu ',
     'tos_link' => 'Pakalpojuma noteikumiem',
     'tos_required' => 'Jums jāpiekrīt pakalpojuma noteikumiem',
+    'each' => 'each',
+    'coupon' => 'Coupon',
 ];

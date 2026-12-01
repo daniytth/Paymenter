@@ -22,4 +22,11 @@ return [
     'service' => 'Pakalpojums',
     'select_service' => 'Izvēlieties Pakalpojumu',
     'create' => 'Izveidot',
+    'initial_message' => 'Initial message',
+    'ticket_number' => 'Ticket #:id',
+    'statuses' => [
+        'open' => 'Open',
+        'closed' => 'Closed',
+        'replied' => 'Replied',
+    ],
 ];

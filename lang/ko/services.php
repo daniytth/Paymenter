@@ -54,4 +54,5 @@ return [
     'every_period' => '매 :period :unit',
     'price_every_period' => ':price / :period :unit',
     'expires_at' => '만료일',
+    'products' => 'Product(s)',
 ];

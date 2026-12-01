@@ -27,4 +27,6 @@ return [
     'tos' => 'Jeg Accepterer ',
     'tos_link' => 'Servicevilkår',
     'tos_required' => 'Du skal acceptere vores servicevilkår',
+    'each' => 'each',
+    'coupon' => 'Coupon',
 ];

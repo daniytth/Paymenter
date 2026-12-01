@@ -57,4 +57,5 @@ return [
         'not_received' => 'Wenn du die E-Mail nicht erhalten hast, kannst du eine neue anfordern.',
         'request_another' => 'Bestätigungsmail erneut senden',
     ],
+    'remember_me' => 'Remember me',
 ];
