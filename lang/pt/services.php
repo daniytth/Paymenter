@@ -33,7 +33,7 @@ return [
     'upgrade_service' => 'Fazer Upgrade Do Serviço',
     'upgrade_choose_product' => 'Escolha um produto para fazer upgrade',
     'upgrade_choose_config' => 'Escolha a configuração para o upgrade',
-    'next_step' => 'Próximo passo',
+    'next_step' => 'Próximo Passo',
 
     'upgrade_pending' => 'Você não pode fazer upgrade enquanto houver uma fatura de upgrade ou downgrade em aberto',
 

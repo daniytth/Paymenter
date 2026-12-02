@@ -31,8 +31,8 @@ return [
     'upgrade_summary' => 'Sammanfattning Av Uppgradering',
     'total_today' => 'Totalt idag',
     'upgrade_service' => 'Uppgradera Tjänsten',
-    'upgrade_choose_product' => 'Välj En Produkt Att Uppgradera Till',
-    'upgrade_choose_config' => 'Välj Konfiguration För Uppgraderingen',
+    'upgrade_choose_product' => 'Välj en Produkt att uppgradera till',
+    'upgrade_choose_config' => 'Välj konfiguration för uppgraderingen',
     'next_step' => 'Nästa Steg',
 
     'upgrade_pending' => 'Du kan inte uppgradera medan det redan finns en öppen uppgraderings- eller nedgraderingsfaktura',

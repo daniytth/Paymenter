@@ -31,8 +31,8 @@ return [
     'upgrade_summary' => 'Pregled Nadogradnje',
     'total_today' => 'Ukupno Za Danas',
     'upgrade_service' => 'Nadogradi Uslugu',
-    'upgrade_choose_product' => 'Izaberite Proizvod Za Nadogradnju',
-    'upgrade_choose_config' => 'Izaberite Konfiguraciju Za Nadogradnju',
+    'upgrade_choose_product' => 'Izaberite proizvod za nadogradnju',
+    'upgrade_choose_config' => 'Izaberite konfiguraciju za nadogradnju',
     'next_step' => 'Sledeći Korak',
 
     'upgrade_pending' => 'Ne možete izvršiti nadogradnju dok postoji otvorena faktura za nadogradnju ili degradaciju',

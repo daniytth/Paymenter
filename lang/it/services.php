@@ -19,7 +19,7 @@ return [
     'cancel_immediate' => 'Cancella Immediatamente',
     'cancel_end_of_period' => 'Annulla Alla Fine Del Periodo Di Fatturazione',
     'cancel_immediate_warning' => 'Quando premi il pulsante qui sotto, il servizio verrà immediatamente annullato e non potrai più utilizzarlo.',
-    'cancellation_requested' => 'Richiesta Di Cancellazione',
+    'cancellation_requested' => 'Richiesta di cancellazione',
     'not_cancellable' => 'Questo servizio non può essere annullato',
 
     'current_plan' => 'Piano Corrente',

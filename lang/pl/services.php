@@ -31,9 +31,9 @@ return [
     'upgrade_summary' => 'Podsumowanie Ulepszenia',
     'total_today' => 'Łącznie Dzisiaj',
     'upgrade_service' => 'Ulepsz Usługę',
-    'upgrade_choose_product' => 'Wybierz Produkt, Do Którego Chcesz Ulepszyć',
-    'upgrade_choose_config' => 'Wybierz Konfigurację Ulepszenia',
-    'next_step' => 'Następny krok',
+    'upgrade_choose_product' => 'Wybierz produkt, do którego chcesz ulepszyć',
+    'upgrade_choose_config' => 'Wybierz konfigurację ulepszenia',
+    'next_step' => 'Następny Krok',
 
     'upgrade_pending' => 'Nie możesz ulepszyć, dopóki otwarta jest faktura za ulepszenie lub obniżenie',
 

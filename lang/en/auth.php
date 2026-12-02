@@ -18,15 +18,15 @@ return [
     'throttle' => 'Too many login attempts. Please try again in :seconds seconds.',
 
     'sign_in' => 'Sign in',
-    'sign_in_title' => 'Sign in to your account',
-    'remember_me' => 'Remember me',
+    'sign_in_title' => 'Sign In To Your Account',
+    'remember_me' => 'Remember Me',
     'or_sign_in_with' => 'Or sign in with',
     'forgot_password' => 'Forgot your password?',
     'dont_have_account' => 'Don\'t have an account?',
     'already_have_account' => 'Already have an account?',
 
     'sign_up' => 'Sign up',
-    'sign_up_title' => 'Create your account',
+    'sign_up_title' => 'Create Your Account',
 
     'logout' => 'Logout',
 

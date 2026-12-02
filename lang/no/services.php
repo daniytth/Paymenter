@@ -31,10 +31,9 @@ return [
     'upgrade_summary' => 'Oppgraderingssammendrag',
     'total_today' => 'Totalt i Dag',
     'upgrade_service' => 'Oppgrader Tjenesten',
-    'upgrade_choose_product' => 'Velg Et Produkt å Oppgradere Til',
-    'upgrade_choose_config' => 'Velg Konfigurasjon For Oppgraderingen',
-    'next_step' => 'Neste trinn',
-
+    'upgrade_choose_product' => 'Velg et Produkt å oppgradere til',
+    'upgrade_choose_config' => 'Velg konfigurasjon for oppgraderingen',
+    'next_step' => 'Neste Trinn',
     'upgrade_pending' => 'Du kan ikke oppgradere mens det allerede er en oppgraderings- eller nedgraderingsfaktura åpen',
 
     'outstanding_invoice' => 'Du har en utestående faktura.',

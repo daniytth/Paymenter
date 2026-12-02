@@ -31,8 +31,8 @@ return [
     'upgrade_summary' => 'Upgrade-Overzicht',
     'total_today' => 'Totale Prijs Vandaag',
     'upgrade_service' => 'Dienst Upgraden',
-    'upgrade_choose_product' => 'Kies Een Product Om Naar Te Upgraden',
-    'upgrade_choose_config' => 'Kies De Configuratie Voor De Upgrade',
+    'upgrade_choose_product' => 'Kies een product om naar te upgraden',
+    'upgrade_choose_config' => 'Kies de configuratie voor de upgrade',
     'next_step' => 'Volgende Stap',
 
     'upgrade_pending' => 'Je kunt niet upgraden zolang er al een upgrade-/downgradefactuur openstaat',

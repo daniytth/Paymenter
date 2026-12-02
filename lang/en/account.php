@@ -35,15 +35,15 @@ return [
 
     'sessions' => 'Sessions',
     'sessions_description' => 'Manage and log out your active sessions on other browsers and devices.',
-    'logout_sessions' => 'Log this session out',
-    'current_device' => 'Current device',
+    'logout_sessions' => 'Log This Session Out',
+    'current_device' => 'Current Device',
 
     'input' => [
-        'current_password' => 'Current password',
+        'current_password' => 'Current Password',
         'current_password_placeholder' => 'Your current password',
-        'new_password' => 'New password',
+        'new_password' => 'New Password',
         'new_password_placeholder' => 'Your new password',
-        'confirm_password' => 'Confirm password',
+        'confirm_password' => 'Confirm Password',
         'confirm_password_placeholder' => 'Confirm your new password',
 
         'two_factor_code' => 'Enter the code from your authenticator app',
@@ -52,7 +52,7 @@ return [
         'currency' => 'Currency',
         'amount' => 'Amount',
         'amount_placeholder' => 'Amount',
-        'payment_gateway' => 'Payment gateway',
+        'payment_gateway' => 'Payment Gateway',
     ],
 
     'notifications' => [
@@ -67,8 +67,8 @@ return [
     ],
 
     'no_credit' => 'You have no credits.',
-    'add_credit' => 'Add credit',
-    'credit_deposit' => 'Credit deposit (:currency)',
+    'add_credit' => 'Add Credit',
+    'credit_deposit' => 'Credit Deposit (:currency)',
 
     'payment_methods' => 'Payment Methods',
     'no_payment_gateways_available' => 'No payment gateways are available.',

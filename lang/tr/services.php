@@ -31,8 +31,8 @@ return [
     'upgrade_summary' => 'Yükseltme Özeti',
     'total_today' => 'Bugünkü Toplam',
     'upgrade_service' => 'Hizmeti Yükselt',
-    'upgrade_choose_product' => 'Yükseltmek Istediğiniz Ürünü Seçin',
-    'upgrade_choose_config' => 'Yükseltme Için Yapılandırmayı Seçin',
+    'upgrade_choose_product' => 'Yükseltmek istediğiniz ürünü seçin',
+    'upgrade_choose_config' => 'Yükseltme için yapılandırmayı seçin',
     'next_step' => 'Sonraki Adım',
 
     'upgrade_pending' => 'Hâlihazırda açık bir yükseltme veya düşürme faturası bulunduğundan yükseltme yapamazsınız.',
