@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'Base de conhecimento',
+    'subtitle' => 'Pesquise nossos artigos ou navegue pelas categorias para encontrar respostas rapidamente.',
+    'articles_count' => '{0} Nenhum artigo|{1} :count artigo|[2,*] :count artigos',
+    'see_all_articles' => 'Ver todos os artigos',
+    'back_to_knowledgebase' => 'Voltar à base de conhecimento',
+    'related_articles' => 'Artigos relacionados',
+    'no_related_articles' => 'Ainda não há artigos relacionados.',
+    'view_count' => '{0} Nenhuma visualização|{1} :count visualização|[2,*] :count visualizações',
+    'search_placeholder' => 'Pesquisar artigos',
+    'search_results_heading' => 'Resultados da pesquisa',
+    'no_results' => 'Nenhum artigo corresponde à sua pesquisa.',
+    'results_count' => '{0} Nenhum item|{1} :count item|[2,*] :count itens',
+    'view_article' => 'Ver artigo',
+    'view_articles' => 'Ver artigos',
+    'subcategories' => 'Subcategorias',
+    'clear_search' => 'Limpar pesquisa',
+    'searching' => 'Pesquisando...',
+    'previous_article' => 'Artigo anterior',
+    'next_article' => 'Próximo artigo',
+    'previous' => 'Anterior',
+    'next' => 'Próximo',
+    'no_previous_article' => 'Nenhum artigo anterior',
+    'no_next_article' => 'Nenhum próximo artigo',
+];

@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'नॉलेजबेस',
+    'subtitle' => 'त्वरित उत्तर खोजने के लिए हमारे लेख खोजें या श्रेणियाँ ब्राउज़ करें।',
+    'articles_count' => '{0} कोई लेख नहीं|{1} :count लेख|[2,*] :count लेख',
+    'see_all_articles' => 'सभी लेख देखें',
+    'back_to_knowledgebase' => 'नॉलेजबेस पर वापस जाएं',
+    'related_articles' => 'संबंधित लेख',
+    'no_related_articles' => 'अभी तक कोई संबंधित लेख नहीं।',
+    'view_count' => '{0} कोई व्यू नहीं|{1} :count व्यू|[2,*] :count व्यू',
+    'search_placeholder' => 'लेख खोजें',
+    'search_results_heading' => 'खोज परिणाम',
+    'no_results' => 'आपकी खोज से कोई लेख मेल नहीं खाया।',
+    'results_count' => '{0} कोई आइटम नहीं|{1} :count आइटम|[2,*] :count आइटम',
+    'view_article' => 'लेख देखें',
+    'view_articles' => 'लेख देखें',
+    'subcategories' => 'उपश्रेणियाँ',
+    'clear_search' => 'खोज साफ़ करें',
+    'searching' => 'खोज रहे हैं...',
+    'previous_article' => 'पिछला लेख',
+    'next_article' => 'अगला लेख',
+    'previous' => 'पिछला',
+    'next' => 'अगला',
+    'no_previous_article' => 'कोई पिछला लेख नहीं',
+    'no_next_article' => 'कोई अगला लेख नहीं',
+];

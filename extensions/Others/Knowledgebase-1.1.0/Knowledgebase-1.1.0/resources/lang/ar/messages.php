@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'قاعدة المعرفة',
+    'subtitle' => 'ابحث في مقالاتنا أو تصفح الفئات للعثور على إجابات بسرعة.',
+    'articles_count' => '{0} لا توجد مقالات|{1} مقالة واحدة|[2,*] :count مقالات',
+    'see_all_articles' => 'عرض جميع المقالات',
+    'back_to_knowledgebase' => 'العودة إلى قاعدة المعرفة',
+    'related_articles' => 'مقالات ذات صلة',
+    'no_related_articles' => 'لا توجد مقالات ذات صلة بعد.',
+    'view_count' => '{0} لا توجد مشاهدات|{1} مشاهدة واحدة|[2,*] :count مشاهدات',
+    'search_placeholder' => 'البحث عن المقالات',
+    'search_results_heading' => 'نتائج البحث',
+    'no_results' => 'لم يتم العثور على مقالات تطابق بحثك.',
+    'results_count' => '{0} لا توجد عناصر|{1} عنصر واحد|[2,*] :count عناصر',
+    'view_article' => 'عرض المقالة',
+    'view_articles' => 'عرض المقالات',
+    'subcategories' => 'الفئات الفرعية',
+    'clear_search' => 'مسح البحث',
+    'searching' => 'جارٍ البحث...',
+    'previous_article' => 'المقالة السابقة',
+    'next_article' => 'المقالة التالية',
+    'previous' => 'السابق',
+    'next' => 'التالي',
+    'no_previous_article' => 'لا توجد مقالة سابقة',
+    'no_next_article' => 'لا توجد مقالة تالية',
+];

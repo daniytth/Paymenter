@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'Wissensdatenbank',
+    'subtitle' => 'Durchsuchen Sie unsere Artikel oder stöbern Sie in Kategorien, um schnell Antworten zu finden.',
+    'articles_count' => '{0} Keine Artikel|{1} :count Artikel|[2,*] :count Artikel',
+    'see_all_articles' => 'Alle Artikel anzeigen',
+    'back_to_knowledgebase' => 'Zurück zur Wissensdatenbank',
+    'related_articles' => 'Verwandte Artikel',
+    'no_related_articles' => 'Noch keine verwandten Artikel.',
+    'view_count' => '{0} Keine Aufrufe|{1} :count Aufruf|[2,*] :count Aufrufe',
+    'search_placeholder' => 'Nach Artikeln suchen',
+    'search_results_heading' => 'Suchergebnisse',
+    'no_results' => 'Keine Artikel entsprachen Ihrer Suche.',
+    'results_count' => '{0} Keine Einträge|{1} :count Eintrag|[2,*] :count Einträge',
+    'view_article' => 'Artikel anzeigen',
+    'view_articles' => 'Artikel anzeigen',
+    'subcategories' => 'Unterkategorien',
+    'clear_search' => 'Suche löschen',
+    'searching' => 'Suche läuft...',
+    'previous_article' => 'Vorheriger Artikel',
+    'next_article' => 'Nächster Artikel',
+    'previous' => 'Zurück',
+    'next' => 'Weiter',
+    'no_previous_article' => 'Kein vorheriger Artikel',
+    'no_next_article' => 'Kein nächster Artikel',
+];

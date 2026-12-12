@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'Bilgi Bankası',
+    'subtitle' => 'Hızlıca yanıt bulmak için makalelerimizde arama yapın veya kategorilere göz atın.',
+    'articles_count' => '{0} Makale yok|{1} :count makale|[2,*] :count makale',
+    'see_all_articles' => 'Tüm makaleleri görüntüle',
+    'back_to_knowledgebase' => 'Bilgi Bankasına Dön',
+    'related_articles' => 'İlgili Makaleler',
+    'no_related_articles' => 'Henüz ilgili makale yok.',
+    'view_count' => '{0} Görüntülenme yok|{1} :count görüntülenme|[2,*] :count görüntülenme',
+    'search_placeholder' => 'Makale ara',
+    'search_results_heading' => 'Arama sonuçları',
+    'no_results' => 'Aramanızla eşleşen makale bulunamadı.',
+    'results_count' => '{0} Öğe yok|{1} :count öğe|[2,*] :count öğe',
+    'view_article' => 'Makaleyi görüntüle',
+    'view_articles' => 'Makaleleri görüntüle',
+    'subcategories' => 'Alt kategoriler',
+    'clear_search' => 'Aramayı temizle',
+    'searching' => 'Aranıyor...',
+    'previous_article' => 'Önceki makale',
+    'next_article' => 'Sonraki makale',
+    'previous' => 'Önceki',
+    'next' => 'Sonraki',
+    'no_previous_article' => 'Önceki makale yok',
+    'no_next_article' => 'Sonraki makale yok',
+];

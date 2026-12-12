@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'Tudásbázis',
+    'subtitle' => 'Keressen cikkeink között, vagy böngésszen a kategóriákban a gyors válaszokért.',
+    'articles_count' => '{0} Nincsenek cikkek|{1} :count cikk|[2,*] :count cikk',
+    'see_all_articles' => 'Összes cikk megtekintése',
+    'back_to_knowledgebase' => 'Vissza a tudásbázishoz',
+    'related_articles' => 'Kapcsolódó cikkek',
+    'no_related_articles' => 'Még nincsenek kapcsolódó cikkek.',
+    'view_count' => '{0} Nincs megtekintés|{1} :count megtekintés|[2,*] :count megtekintés',
+    'search_placeholder' => 'Cikkek keresése',
+    'search_results_heading' => 'Keresési eredmények',
+    'no_results' => 'Egyetlen cikk sem felelt meg a keresésnek.',
+    'results_count' => '{0} Nincsenek elemek|{1} :count elem|[2,*] :count elem',
+    'view_article' => 'Cikk megtekintése',
+    'view_articles' => 'Cikkek megtekintése',
+    'subcategories' => 'Alkategóriák',
+    'clear_search' => 'Keresés törlése',
+    'searching' => 'Keresés...',
+    'previous_article' => 'Előző cikk',
+    'next_article' => 'Következő cikk',
+    'previous' => 'Előző',
+    'next' => 'Következő',
+    'no_previous_article' => 'Nincs előző cikk',
+    'no_next_article' => 'Nincs következő cikk',
+];

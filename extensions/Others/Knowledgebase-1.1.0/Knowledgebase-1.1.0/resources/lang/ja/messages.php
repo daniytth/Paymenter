@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'ナレッジベース',
+    'subtitle' => '記事を検索するかカテゴリを閲覧して、回答をすばやく見つけましょう。',
+    'articles_count' => '{0} 記事なし|{1} :count 件の記事|[2,*] :count 件の記事',
+    'see_all_articles' => 'すべての記事を見る',
+    'back_to_knowledgebase' => 'ナレッジベースに戻る',
+    'related_articles' => '関連記事',
+    'no_related_articles' => '関連記事はまだありません。',
+    'view_count' => '{0} 閲覧なし|{1} :count 回閲覧|[2,*] :count 回閲覧',
+    'search_placeholder' => '記事を検索',
+    'search_results_heading' => '検索結果',
+    'no_results' => '検索に一致する記事はありませんでした。',
+    'results_count' => '{0} 項目なし|{1} :count 件|[2,*] :count 件',
+    'view_article' => '記事を見る',
+    'view_articles' => '記事を見る',
+    'subcategories' => 'サブカテゴリ',
+    'clear_search' => '検索をクリア',
+    'searching' => '検索中...',
+    'previous_article' => '前の記事',
+    'next_article' => '次の記事',
+    'previous' => '前へ',
+    'next' => '次へ',
+    'no_previous_article' => '前の記事はありません',
+    'no_next_article' => '次の記事はありません',
+];

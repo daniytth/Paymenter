@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'Baza wiedzy',
+    'subtitle' => 'Przeszukaj nasze artykuły lub przeglądaj kategorie, aby szybko znaleźć odpowiedzi.',
+    'articles_count' => '{0} Brak artykułów|{1} :count artykuł|[2,*] :count artykułów',
+    'see_all_articles' => 'Zobacz wszystkie artykuły',
+    'back_to_knowledgebase' => 'Powrót do bazy wiedzy',
+    'related_articles' => 'Powiązane artykuły',
+    'no_related_articles' => 'Brak powiązanych artykułów.',
+    'view_count' => '{0} Brak wyświetleń|{1} :count wyświetlenie|[2,*] :count wyświetleń',
+    'search_placeholder' => 'Szukaj artykułów',
+    'search_results_heading' => 'Wyniki wyszukiwania',
+    'no_results' => 'Żaden artykuł nie pasuje do Twojego wyszukiwania.',
+    'results_count' => '{0} Brak elementów|{1} :count element|[2,*] :count elementów',
+    'view_article' => 'Zobacz artykuł',
+    'view_articles' => 'Zobacz artykuły',
+    'subcategories' => 'Podkategorie',
+    'clear_search' => 'Wyczyść wyszukiwanie',
+    'searching' => 'Wyszukiwanie...',
+    'previous_article' => 'Poprzedni artykuł',
+    'next_article' => 'Następny artykuł',
+    'previous' => 'Poprzedni',
+    'next' => 'Następny',
+    'no_previous_article' => 'Brak poprzedniego artykułu',
+    'no_next_article' => 'Brak następnego artykułu',
+];

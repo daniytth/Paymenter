@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'База знань',
+    'subtitle' => 'Шукайте в наших статтях або переглядайте категорії, щоб швидко знайти відповіді.',
+    'articles_count' => '{0} Немає статей|{1} :count стаття|[2,*] :count статей',
+    'see_all_articles' => 'Переглянути всі статті',
+    'back_to_knowledgebase' => 'Повернутися до бази знань',
+    'related_articles' => 'Пов\'язані статті',
+    'no_related_articles' => 'Пов\'язаних статей ще немає.',
+    'view_count' => '{0} Немає переглядів|{1} :count перегляд|[2,*] :count переглядів',
+    'search_placeholder' => 'Пошук статей',
+    'search_results_heading' => 'Результати пошуку',
+    'no_results' => 'Жодна стаття не відповідає вашому запиту.',
+    'results_count' => '{0} Немає елементів|{1} :count елемент|[2,*] :count елементів',
+    'view_article' => 'Переглянути статтю',
+    'view_articles' => 'Переглянути статті',
+    'subcategories' => 'Підкатегорії',
+    'clear_search' => 'Очистити пошук',
+    'searching' => 'Пошук...',
+    'previous_article' => 'Попередня стаття',
+    'next_article' => 'Наступна стаття',
+    'previous' => 'Попередня',
+    'next' => 'Наступна',
+    'no_previous_article' => 'Немає попередньої статті',
+    'no_next_article' => 'Немає наступної статті',
+];

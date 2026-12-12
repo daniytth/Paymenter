@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'Basis Pengetahuan',
+    'subtitle' => 'Cari di artikel kami atau jelajahi kategori untuk menemukan jawaban dengan cepat.',
+    'articles_count' => '{0} Tidak ada artikel|{1} :count artikel|[2,*] :count artikel',
+    'see_all_articles' => 'Lihat semua artikel',
+    'back_to_knowledgebase' => 'Kembali ke Basis Pengetahuan',
+    'related_articles' => 'Artikel Terkait',
+    'no_related_articles' => 'Belum ada artikel terkait.',
+    'view_count' => '{0} Tidak ada tayangan|{1} :count tayangan|[2,*] :count tayangan',
+    'search_placeholder' => 'Cari artikel',
+    'search_results_heading' => 'Hasil pencarian',
+    'no_results' => 'Tidak ada artikel yang cocok dengan pencarian Anda.',
+    'results_count' => '{0} Tidak ada item|{1} :count item|[2,*] :count item',
+    'view_article' => 'Lihat artikel',
+    'view_articles' => 'Lihat artikel',
+    'subcategories' => 'Subkategori',
+    'clear_search' => 'Hapus pencarian',
+    'searching' => 'Mencari...',
+    'previous_article' => 'Artikel sebelumnya',
+    'next_article' => 'Artikel berikutnya',
+    'previous' => 'Sebelumnya',
+    'next' => 'Berikutnya',
+    'no_previous_article' => 'Tidak ada artikel sebelumnya',
+    'no_next_article' => 'Tidak ada artikel berikutnya',
+];

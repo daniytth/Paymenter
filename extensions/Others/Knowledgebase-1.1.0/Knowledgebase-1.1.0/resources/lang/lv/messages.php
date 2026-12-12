@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'Zināšanu bāze',
+    'subtitle' => 'Meklējiet mūsu rakstos vai pārlūkojiet kategorijas, lai ātri atrastu atbildes.',
+    'articles_count' => '{0} Nav rakstu|{1} :count raksts|[2,*] :count raksti',
+    'see_all_articles' => 'Skatīt visus rakstus',
+    'back_to_knowledgebase' => 'Atgriezties uz zināšanu bāzi',
+    'related_articles' => 'Saistītie raksti',
+    'no_related_articles' => 'Vēl nav saistīto rakstu.',
+    'view_count' => '{0} Nav skatījumu|{1} :count skatījums|[2,*] :count skatījumi',
+    'search_placeholder' => 'Meklēt rakstus',
+    'search_results_heading' => 'Meklēšanas rezultāti',
+    'no_results' => 'Neviens raksts neatbilst jūsu meklējumam.',
+    'results_count' => '{0} Nav vienumu|{1} :count vienums|[2,*] :count vienumi',
+    'view_article' => 'Skatīt rakstu',
+    'view_articles' => 'Skatīt rakstus',
+    'subcategories' => 'Apakškategorijas',
+    'clear_search' => 'Notīrīt meklēšanu',
+    'searching' => 'Meklē...',
+    'previous_article' => 'Iepriekšējais raksts',
+    'next_article' => 'Nākamais raksts',
+    'previous' => 'Iepriekšējais',
+    'next' => 'Nākamais',
+    'no_previous_article' => 'Nav iepriekšējā raksta',
+    'no_next_article' => 'Nav nākamā raksta',
+];

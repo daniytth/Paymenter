@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => '知识库',
+    'subtitle' => '搜索我们的文章或浏览分类，快速找到答案。',
+    'articles_count' => '{0} 没有文章|{1} :count 篇文章|[2,*] :count 篇文章',
+    'see_all_articles' => '查看所有文章',
+    'back_to_knowledgebase' => '返回知识库',
+    'related_articles' => '相关文章',
+    'no_related_articles' => '暂无相关文章。',
+    'view_count' => '{0} 没有浏览量|{1} :count 次浏览|[2,*] :count 次浏览',
+    'search_placeholder' => '搜索文章',
+    'search_results_heading' => '搜索结果',
+    'no_results' => '没有与您的搜索匹配的文章。',
+    'results_count' => '{0} 没有项目|{1} :count 个项目|[2,*] :count 个项目',
+    'view_article' => '查看文章',
+    'view_articles' => '查看文章',
+    'subcategories' => '子分类',
+    'clear_search' => '清除搜索',
+    'searching' => '搜索中...',
+    'previous_article' => '上一篇文章',
+    'next_article' => '下一篇文章',
+    'previous' => '上一页',
+    'next' => '下一页',
+    'no_previous_article' => '没有上一篇文章',
+    'no_next_article' => '没有下一篇文章',
+];

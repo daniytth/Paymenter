@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'Kunnskapsbase',
+    'subtitle' => 'Søk i artiklene våre eller bla gjennom kategorier for å finne svar raskt.',
+    'articles_count' => '{0} Ingen artikler|{1} :count artikkel|[2,*] :count artikler',
+    'see_all_articles' => 'Se alle artikler',
+    'back_to_knowledgebase' => 'Tilbake til kunnskapsbase',
+    'related_articles' => 'Relaterte artikler',
+    'no_related_articles' => 'Ingen relaterte artikler ennå.',
+    'view_count' => '{0} Ingen visninger|{1} :count visning|[2,*] :count visninger',
+    'search_placeholder' => 'Søk etter artikler',
+    'search_results_heading' => 'Søkeresultater',
+    'no_results' => 'Ingen artikler samsvarte med søket ditt.',
+    'results_count' => '{0} Ingen elementer|{1} :count element|[2,*] :count elementer',
+    'view_article' => 'Se artikkel',
+    'view_articles' => 'Se artikler',
+    'subcategories' => 'Underkategorier',
+    'clear_search' => 'Tøm søk',
+    'searching' => 'Søker...',
+    'previous_article' => 'Forrige artikkel',
+    'next_article' => 'Neste artikkel',
+    'previous' => 'Forrige',
+    'next' => 'Neste',
+    'no_previous_article' => 'Ingen forrige artikkel',
+    'no_next_article' => 'Ingen neste artikkel',
+];

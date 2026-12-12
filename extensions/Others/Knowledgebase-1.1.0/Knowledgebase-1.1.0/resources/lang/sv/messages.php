@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'Kunskapsbas',
+    'subtitle' => 'Sök i våra artiklar eller bläddra bland kategorier för att hitta svar snabbt.',
+    'articles_count' => '{0} Inga artiklar|{1} :count artikel|[2,*] :count artiklar',
+    'see_all_articles' => 'Visa alla artiklar',
+    'back_to_knowledgebase' => 'Tillbaka till kunskapsbas',
+    'related_articles' => 'Relaterade artiklar',
+    'no_related_articles' => 'Inga relaterade artiklar ännu.',
+    'view_count' => '{0} Inga visningar|{1} :count visning|[2,*] :count visningar',
+    'search_placeholder' => 'Sök efter artiklar',
+    'search_results_heading' => 'Sökresultat',
+    'no_results' => 'Inga artiklar matchade din sökning.',
+    'results_count' => '{0} Inga objekt|{1} :count objekt|[2,*] :count objekt',
+    'view_article' => 'Visa artikel',
+    'view_articles' => 'Visa artiklar',
+    'subcategories' => 'Underkategorier',
+    'clear_search' => 'Rensa sökning',
+    'searching' => 'Söker...',
+    'previous_article' => 'Föregående artikel',
+    'next_article' => 'Nästa artikel',
+    'previous' => 'Föregående',
+    'next' => 'Nästa',
+    'no_previous_article' => 'Ingen föregående artikel',
+    'no_next_article' => 'Ingen nästa artikel',
+];

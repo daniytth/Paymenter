@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => '지식 베이스',
+    'subtitle' => '기사를 검색하거나 카테고리를 탐색하여 빠르게 답변을 찾아보세요.',
+    'articles_count' => '{0} 기사 없음|{1} :count개 기사|[2,*] :count개 기사',
+    'see_all_articles' => '모든 기사 보기',
+    'back_to_knowledgebase' => '지식 베이스로 돌아가기',
+    'related_articles' => '관련 기사',
+    'no_related_articles' => '아직 관련 기사가 없습니다.',
+    'view_count' => '{0} 조회수 없음|{1} :count회 조회|[2,*] :count회 조회',
+    'search_placeholder' => '기사 검색',
+    'search_results_heading' => '검색 결과',
+    'no_results' => '검색과 일치하는 기사가 없습니다.',
+    'results_count' => '{0} 항목 없음|{1} :count개 항목|[2,*] :count개 항목',
+    'view_article' => '기사 보기',
+    'view_articles' => '기사 보기',
+    'subcategories' => '하위 카테고리',
+    'clear_search' => '검색 지우기',
+    'searching' => '검색 중...',
+    'previous_article' => '이전 기사',
+    'next_article' => '다음 기사',
+    'previous' => '이전',
+    'next' => '다음',
+    'no_previous_article' => '이전 기사 없음',
+    'no_next_article' => '다음 기사 없음',
+];

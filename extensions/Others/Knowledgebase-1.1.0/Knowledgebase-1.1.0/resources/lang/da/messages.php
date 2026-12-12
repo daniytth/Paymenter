@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'Vidensbase',
+    'subtitle' => 'Søg i vores artikler eller gennemse kategorier for at finde svar hurtigt.',
+    'articles_count' => '{0} Ingen artikler|{1} :count artikel|[2,*] :count artikler',
+    'see_all_articles' => 'Se alle artikler',
+    'back_to_knowledgebase' => 'Tilbage til vidensbase',
+    'related_articles' => 'Relaterede artikler',
+    'no_related_articles' => 'Ingen relaterede artikler endnu.',
+    'view_count' => '{0} Ingen visninger|{1} :count visning|[2,*] :count visninger',
+    'search_placeholder' => 'Søg efter artikler',
+    'search_results_heading' => 'Søgeresultater',
+    'no_results' => 'Ingen artikler matchede din søgning.',
+    'results_count' => '{0} Ingen elementer|{1} :count element|[2,*] :count elementer',
+    'view_article' => 'Se artikel',
+    'view_articles' => 'Se artikler',
+    'subcategories' => 'Underkategorier',
+    'clear_search' => 'Ryd søgning',
+    'searching' => 'Søger...',
+    'previous_article' => 'Forrige artikel',
+    'next_article' => 'Næste artikel',
+    'previous' => 'Forrige',
+    'next' => 'Næste',
+    'no_previous_article' => 'Ingen forrige artikel',
+    'no_next_article' => 'Ingen næste artikel',
+];

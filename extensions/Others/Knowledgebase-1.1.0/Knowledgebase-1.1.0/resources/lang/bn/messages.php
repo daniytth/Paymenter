@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'নলেজবেস',
+    'subtitle' => 'দ্রুত উত্তর খুঁজে পেতে আমাদের নিবন্ধগুলি অনুসন্ধান করুন বা বিভাগগুলি ব্রাউজ করুন।',
+    'articles_count' => '{0} কোন নিবন্ধ নেই|{1} :count নিবন্ধ|[2,*] :count নিবন্ধ',
+    'see_all_articles' => 'সকল নিবন্ধ দেখুন',
+    'back_to_knowledgebase' => 'নলেজবেসে ফিরে যান',
+    'related_articles' => 'সম্পর্কিত নিবন্ধ',
+    'no_related_articles' => 'এখনও কোন সম্পর্কিত নিবন্ধ নেই।',
+    'view_count' => '{0} কোন ভিউ নেই|{1} :count ভিউ|[2,*] :count ভিউ',
+    'search_placeholder' => 'নিবন্ধ অনুসন্ধান করুন',
+    'search_results_heading' => 'অনুসন্ধান ফলাফল',
+    'no_results' => 'আপনার অনুসন্ধানের সাথে কোন নিবন্ধ মেলেনি।',
+    'results_count' => '{0} কোন আইটেম নেই|{1} :count আইটেম|[2,*] :count আইটেম',
+    'view_article' => 'নিবন্ধ দেখুন',
+    'view_articles' => 'নিবন্ধগুলি দেখুন',
+    'subcategories' => 'উপবিভাগ',
+    'clear_search' => 'অনুসন্ধান সাফ করুন',
+    'searching' => 'অনুসন্ধান করা হচ্ছে...',
+    'previous_article' => 'পূর্ববর্তী নিবন্ধ',
+    'next_article' => 'পরবর্তী নিবন্ধ',
+    'previous' => 'পূর্ববর্তী',
+    'next' => 'পরবর্তী',
+    'no_previous_article' => 'কোন পূর্ববর্তী নিবন্ধ নেই',
+    'no_next_article' => 'কোন পরবর্তী নিবন্ধ নেই',
+];

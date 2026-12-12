@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'Kennisbank',
+    'subtitle' => 'Doorzoek onze artikelen of blader door categorieën om snel antwoorden te vinden.',
+    'articles_count' => '{0} Geen artikelen|{1} :count artikel|[2,*] :count artikelen',
+    'see_all_articles' => 'Alle artikelen bekijken',
+    'back_to_knowledgebase' => 'Terug naar kennisbank',
+    'related_articles' => 'Gerelateerde artikelen',
+    'no_related_articles' => 'Nog geen gerelateerde artikelen.',
+    'view_count' => '{0} Geen weergaven|{1} :count weergave|[2,*] :count weergaven',
+    'search_placeholder' => 'Zoek naar artikelen',
+    'search_results_heading' => 'Zoekresultaten',
+    'no_results' => 'Geen artikelen gevonden voor uw zoekopdracht.',
+    'results_count' => '{0} Geen items|{1} :count item|[2,*] :count items',
+    'view_article' => 'Artikel bekijken',
+    'view_articles' => 'Artikelen bekijken',
+    'subcategories' => 'Subcategorieën',
+    'clear_search' => 'Zoekopdracht wissen',
+    'searching' => 'Zoeken...',
+    'previous_article' => 'Vorig artikel',
+    'next_article' => 'Volgend artikel',
+    'previous' => 'Vorige',
+    'next' => 'Volgende',
+    'no_previous_article' => 'Geen vorig artikel',
+    'no_next_article' => 'Geen volgend artikel',
+];

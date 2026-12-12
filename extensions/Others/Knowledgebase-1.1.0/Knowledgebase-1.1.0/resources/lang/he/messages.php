@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'בסיס ידע',
+    'subtitle' => 'חפש במאמרים שלנו או עיין בקטגוריות כדי למצוא תשובות במהירות.',
+    'articles_count' => '{0} אין מאמרים|{1} מאמר אחד|[2,*] :count מאמרים',
+    'see_all_articles' => 'צפה בכל המאמרים',
+    'back_to_knowledgebase' => 'חזרה לבסיס הידע',
+    'related_articles' => 'מאמרים קשורים',
+    'no_related_articles' => 'אין עדיין מאמרים קשורים.',
+    'view_count' => '{0} אין צפיות|{1} צפייה אחת|[2,*] :count צפיות',
+    'search_placeholder' => 'חפש מאמרים',
+    'search_results_heading' => 'תוצאות חיפוש',
+    'no_results' => 'לא נמצאו מאמרים התואמים את החיפוש שלך.',
+    'results_count' => '{0} אין פריטים|{1} פריט אחד|[2,*] :count פריטים',
+    'view_article' => 'צפה במאמר',
+    'view_articles' => 'צפה במאמרים',
+    'subcategories' => 'תת-קטגוריות',
+    'clear_search' => 'נקה חיפוש',
+    'searching' => 'מחפש...',
+    'previous_article' => 'מאמר קודם',
+    'next_article' => 'מאמר הבא',
+    'previous' => 'הקודם',
+    'next' => 'הבא',
+    'no_previous_article' => 'אין מאמר קודם',
+    'no_next_article' => 'אין מאמר הבא',
+];

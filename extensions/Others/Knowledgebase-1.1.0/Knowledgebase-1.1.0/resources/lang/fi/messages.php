@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'Tietopankki',
+    'subtitle' => 'Hae artikkeleistamme tai selaa luokkia löytääksesi vastauksia nopeasti.',
+    'articles_count' => '{0} Ei artikkeleita|{1} :count artikkeli|[2,*] :count artikkelia',
+    'see_all_articles' => 'Näytä kaikki artikkelit',
+    'back_to_knowledgebase' => 'Takaisin tietopankkiin',
+    'related_articles' => 'Aiheeseen liittyvät artikkelit',
+    'no_related_articles' => 'Ei vielä aiheeseen liittyviä artikkeleita.',
+    'view_count' => '{0} Ei katseluita|{1} :count katselu|[2,*] :count katselua',
+    'search_placeholder' => 'Hae artikkeleita',
+    'search_results_heading' => 'Hakutulokset',
+    'no_results' => 'Yksikään artikkeli ei vastannut hakuasi.',
+    'results_count' => '{0} Ei kohteita|{1} :count kohde|[2,*] :count kohdetta',
+    'view_article' => 'Näytä artikkeli',
+    'view_articles' => 'Näytä artikkelit',
+    'subcategories' => 'Alaluokat',
+    'clear_search' => 'Tyhjennä haku',
+    'searching' => 'Haetaan...',
+    'previous_article' => 'Edellinen artikkeli',
+    'next_article' => 'Seuraava artikkeli',
+    'previous' => 'Edellinen',
+    'next' => 'Seuraava',
+    'no_previous_article' => 'Ei edellistä artikkelia',
+    'no_next_article' => 'Ei seuraavaa artikkelia',
+];

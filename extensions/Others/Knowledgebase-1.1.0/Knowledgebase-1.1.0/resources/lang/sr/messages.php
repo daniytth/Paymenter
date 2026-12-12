@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'Baza znanja',
+    'subtitle' => 'Pretražite naše članke ili pregledajte kategorije da biste brzo pronašli odgovore.',
+    'articles_count' => '{0} Nema članaka|{1} :count članak|[2,*] :count članaka',
+    'see_all_articles' => 'Prikaži sve članke',
+    'back_to_knowledgebase' => 'Nazad na bazu znanja',
+    'related_articles' => 'Povezani članci',
+    'no_related_articles' => 'Još nema povezanih članaka.',
+    'view_count' => '{0} Nema pregleda|{1} :count pregled|[2,*] :count pregleda',
+    'search_placeholder' => 'Pretraži članke',
+    'search_results_heading' => 'Rezultati pretrage',
+    'no_results' => 'Nijedan članak ne odgovara vašoj pretrazi.',
+    'results_count' => '{0} Nema stavki|{1} :count stavka|[2,*] :count stavki',
+    'view_article' => 'Prikaži članak',
+    'view_articles' => 'Prikaži članke',
+    'subcategories' => 'Podkategorije',
+    'clear_search' => 'Obriši pretragu',
+    'searching' => 'Pretraživanje...',
+    'previous_article' => 'Prethodni članak',
+    'next_article' => 'Sledeći članak',
+    'previous' => 'Prethodno',
+    'next' => 'Sledeće',
+    'no_previous_article' => 'Nema prethodnog članka',
+    'no_next_article' => 'Nema sledećeg članka',
+];
