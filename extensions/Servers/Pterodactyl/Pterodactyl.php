@@ -23,6 +23,62 @@ use Illuminate\Support\Str;
 )]
 class Pterodactyl extends Server
 {
+    private const LANGUAGES = [
+        'ar' => 'العربية',
+        'bn' => 'বাংলা',
+        'da' => 'Dansk',
+        'de' => 'Deutsch',
+        'en' => 'English',
+        'es' => 'Español',
+        'fi' => 'Suomi',
+        'fr' => 'Français',
+        'he' => 'עברית',
+        'hi' => 'हिन्दी',
+        'hu' => 'Magyar',
+        'id' => 'Bahasa Indonesia',
+        'it' => 'Italiano',
+        'ja' => '日本語',
+        'ko' => '한국어',
+        'lv' => 'Latviešu',
+        'nl' => 'Nederlands',
+        'no' => 'Norsk',
+        'pl' => 'Polski',
+        'pt' => 'Português',
+        'sr' => 'Srpski',
+        'sv' => 'Svenska',
+        'tr' => 'Türkçe',
+        'uk' => 'Українська',
+        'zh' => '中文',
+    ];
+
+    private const BUTTON_LABELS = [
+        'ar' => 'الانتقال إلى الخادم',
+        'bn' => 'সার্ভারে যান',
+        'da' => 'Gå til server',
+        'de' => 'Zum Server',
+        'en' => 'Go to server',
+        'es' => 'Ir al servidor',
+        'fi' => 'Siirry palvelimelle',
+        'fr' => 'Accéder au serveur',
+        'he' => 'מעבר לשרת',
+        'hi' => 'सर्वर पर जाएँ',
+        'hu' => 'Ugrás a szerverre',
+        'id' => 'Buka server',
+        'it' => 'Vai al server',
+        'ja' => 'サーバーへ移動',
+        'ko' => '서버로 이동',
+        'lv' => 'Doties uz serveri',
+        'nl' => 'Ga naar server',
+        'no' => 'Gå til server',
+        'pl' => 'Przejdź do serwera',
+        'pt' => 'Ir para o servidor',
+        'sr' => 'Idi na server',
+        'sv' => 'Gå till servern',
+        'tr' => 'Sunucuya git',
+        'uk' => 'Перейти до сервера',
+        'zh' => '前往服务器',
+    ];
+
     public function getConfig($values = []): array
     {
         return [
@@ -41,6 +97,15 @@ class Pterodactyl extends Server
                 'description' => 'Pterodactyl API Key',
                 'required' => true,
                 'encrypted' => true,
+            ],
+            [
+                'name' => 'button_language',
+                'label' => 'Button Language',
+                'type' => 'select',
+                'description' => 'Language of the "Go to server" button',
+                'options' => ['auto' => 'Automatic (current locale)'] + self::LANGUAGES,
+                'default' => 'auto',
+                'required' => false,
             ],
         ];
     }
@@ -96,14 +161,16 @@ class Pterodactyl extends Server
         }
 
         $eggList = [];
-        if (count($nestList) > 0 && isset($values['nest_id']) && $values['nest_id'] !== '') {
+        if (count($nestList) > 0) {
             // Pterodactyl V1
-            try {
-                $eggs = $this->request('/api/application/nests/' . $values['nest_id'] . '/eggs');
-                foreach ($eggs['data'] as $egg) {
-                    $eggList[$egg['attributes']['id']] = $egg['attributes']['name'];
+            if (isset($values['nest_id']) && $values['nest_id'] !== '') {
+                try {
+                    $eggs = $this->request('/api/application/nests/' . $values['nest_id'] . '/eggs');
+                    foreach ($eggs['data'] as $egg) {
+                        $eggList[$egg['attributes']['id']] = $egg['attributes']['name'];
+                    }
+                } catch (Exception $e) {
                 }
-            } catch (Exception $e) {
             }
         } else {
             // Pterodactyl V2
@@ -679,9 +746,26 @@ class Pterodactyl extends Server
         return [
             [
                 'type' => 'button',
-                'label' => 'Go to server',
-                'url' => $this->config('host') . '/server/' . $server['attributes']['identifier'],
+                'label' => $this->getButtonLabel(),
+                'url' => rtrim($this->config('host'), '/') . '/server/' . $server['attributes']['identifier'],
             ],
         ];
+    }
+
+    private function getButtonLabel(): string
+    {
+        $language = $this->config('button_language') ?: 'auto';
+
+        if ($language === 'auto') {
+            // pl. "pt_BR" -> "pt", "zh-CN" -> "zh"
+            $language = strtolower(substr(app()->getLocale(), 0, 2));
+
+            // A norvég locale gyakran "nb" vagy "nn"
+            if (in_array($language, ['nb', 'nn'])) {
+                $language = 'no';
+            }
+        }
+
+        return self::BUTTON_LABELS[$language] ?? self::BUTTON_LABELS['en'];
     }
 }
