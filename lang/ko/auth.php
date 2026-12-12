@@ -53,4 +53,6 @@ return [
         'request_another' => '인증 이메일 재전송',
     ],
     'remember_me' => 'Remember me',
+    'passkey_sign_in_failed' => 'Passkey sign-in failed.',
+    'passkey_registration_failed' => 'Passkey registration failed.',
 ];

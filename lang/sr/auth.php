@@ -53,4 +53,6 @@ return [
         'request_another' => 'Pošalji verifikacioni e-mail ponovo',
     ],
     'remember_me' => 'Remember me',
+    'passkey_sign_in_failed' => 'Passkey sign-in failed.',
+    'passkey_registration_failed' => 'Passkey registration failed.',
 ];

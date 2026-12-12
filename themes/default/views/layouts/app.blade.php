@@ -11,6 +11,16 @@
         - {{ $title }}
         @endisset
     </title>
+    <script>
+        window.Paymenter = {
+            translations: {
+                confirm: @js(__('common.confirm')),
+                cancel: @js(__('common.cancel')),
+                passkeySignInFailed: @js(__('auth.passkey_sign_in_failed')),
+                passkeyRegistrationFailed: @js(__('auth.passkey_registration_failed')),
+            }
+        };
+    </script>
     @livewireStyles
     @vite(['themes/' . config('settings.theme') . '/js/app.js', 'themes/' . config('settings.theme') . '/css/app.css'], config('settings.theme'))
     @include('layouts.colors')

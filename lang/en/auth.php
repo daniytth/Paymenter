@@ -58,4 +58,6 @@ return [
         'not_received' => 'If you did not receive the email you can request another verification email.',
         'request_another' => 'Resend verification email',
     ],
+    'passkey_sign_in_failed' => 'Passkey sign-in failed.',
+    'passkey_registration_failed' => 'Passkey registration failed.',
 ];

@@ -2,6 +2,8 @@ import { Livewire, Alpine } from '../../../vendor/livewire/livewire/dist/livewir
 import anchor from '@alpinejs/anchor'
 import { Passkeys } from '@laravel/passkeys'
 
+const translations = window.Paymenter?.translations ?? {}
+
 document.addEventListener('livewire:init', () => {
     Livewire.hook('request', ({ fail }) => {
         fail(({ status, preventDefault }) => {
@@ -58,8 +60,8 @@ Alpine.store('confirmation', {
     loading: false,
     title: '',
     message: '',
-    confirmText: 'Confirm',
-    cancelText: 'Cancel',
+    confirmText: translations.confirm || 'Confirm',
+    cancelText: translations.cancel || 'Cancel',
     callback: null,
 
     confirm (options) {
@@ -67,8 +69,8 @@ Alpine.store('confirmation', {
         this.loading = false
         this.title = options.title
         this.message = options.message
-        this.confirmText = options.confirmText || 'Confirm'
-        this.cancelText = options.cancelText || 'Cancel'
+        this.confirmText = options.confirmText || translations.confirm || 'Confirm'
+        this.cancelText = options.cancelText || translations.cancel || 'Cancel'
         this.callback = options.callback
     },
 
@@ -128,7 +130,7 @@ Alpine.data('passkeyLogin', () => ({
             const response = await Passkeys.verify({ remember })
             if (response?.redirect) window.location.assign(response.redirect)
         } catch (error) {
-            this.error = error.message || 'Passkey sign-in failed.'
+            this.error = error.message || translations.passkeySignInFailed || 'Passkey sign-in failed.'
             this.loading = false
         }
     }
@@ -168,7 +170,7 @@ Alpine.data('passkeyManager', () => ({
             await this.$wire.$refresh()
         } catch (error) {
             console.error('Passkey registration failed:', error)
-            this.error = error.message || 'Passkey registration failed.'
+            this.error = error.message || translations.passkeyRegistrationFailed || 'Passkey registration failed.'
         } finally {
             this.loading = false
         }
